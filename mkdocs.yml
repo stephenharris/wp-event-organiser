@@ -1,0 +1,818 @@
+site_name: Event Organiser
+site_description: Documentation, guides, FAQ, and product information for Event Organiser.
+site_url: https://wp-event-organiser.github.io/
+repo_url: https://github.com/wp-event-organiser/wp-event-organiser
+theme:
+  name: material
+  features:
+  - navigation.instant
+  - navigation.tabs
+  - navigation.top
+  - navigation.indexes
+  - search.suggest
+  - search.highlight
+  palette:
+  - scheme: default
+    primary: blue grey
+    accent: red
+nav:
+- Home: index.md
+- Blog:
+  - Overview: blog/index.md
+  - Announcements:
+    - 1 4 Released:
+      - 1 4 Released: blog/announcements/1-4-released/index.md
+    - 1 5 1 Pro Released:
+      - 1 5 1 Pro Released: blog/announcements/1-5-1-pro-released/index.md
+    - 2 4 Released:
+      - 2 4 Released: blog/announcements/2-4-released/index.md
+    - 5 Extensions Happy New Year Event Organiser:
+      - 5 Extensions Happy New Year Event Organiser: blog/announcements/5-extensions-happy-new-year-event-organiser/index.md
+    - Affiliates Scheme Launched:
+      - Affiliates Scheme Launched: blog/announcements/affiliates-scheme-launched/index.md
+    - Booking Form Template Changes 1 8:
+      - Booking Form Template Changes 1 8: blog/announcements/booking-form-template-changes-1-8/index.md
+    - Call For Beta Testers:
+      - Call For Beta Testers: blog/announcements/call-for-beta-testers/index.md
+    - Custom Markers For Google Maps:
+      - Custom Markers For Google Maps: blog/announcements/custom-markers-for-google-maps/index.md
+    - Custom Times Occurrences:
+      - Custom Times Occurrences: blog/announcements/custom-times-occurrences/index.md
+    - Discount Codes 1 2:
+      - Discount Codes 1 2: blog/announcements/discount-codes-1-2/index.md
+    - Event Organiser 2 12 0 Released:
+      - Event Organiser 2 12 0 Released: blog/announcements/event-organiser-2-12-0-released/index.md
+    - Event Organiser 2 13 6:
+      - Event Organiser 2 13 6: blog/announcements/event-organiser-2-13-6/index.md
+    - Event Organiser 2 2 Launched:
+      - Event Organiser 2 2 Launched: blog/announcements/event-organiser-2-2-launched/index.md
+    - Event Organiser 2 6:
+      - Event Organiser 2 6: blog/announcements/event-organiser-2-6/index.md
+    - Event Organiser 2 9 0:
+      - Event Organiser 2 9 0: blog/announcements/event-organiser-2-9-0/index.md
+    - Event Organiser 3 0 0 Rc 1:
+      - Event Organiser 3 0 0 Rc 1: blog/announcements/event-organiser-3-0-0-rc-1/index.md
+    - Event Organiser 3 0 0 Release Candidate 2:
+      - Event Organiser 3 0 0 Release Candidate 2: blog/announcements/event-organiser-3-0-0-release-candidate-2/index.md
+    - Event Organiser 3 0 0 Whats Changing:
+      - Event Organiser 3 0 0 Whats Changing: blog/announcements/event-organiser-3-0-0-whats-changing/index.md
+    - Event Organiser 3 1 4:
+      - Event Organiser 3 1 4: blog/announcements/event-organiser-3-1-4/index.md
+    - Event Organiser 3 2 0:
+      - Event Organiser 3 2 0: blog/announcements/event-organiser-3-2-0/index.md
+    - Event Organiser Discount Codes 1 1:
+      - Event Organiser Discount Codes 1 1: blog/announcements/event-organiser-discount-codes-1-1/index.md
+    - Event Organiser Fes 1 1:
+      - Event Organiser Fes 1 1: blog/announcements/event-organiser-fes-1-1/index.md
+    - Event Organiser Fes 1 2 1:
+      - Event Organiser Fes 1 2 1: blog/announcements/event-organiser-fes-1-2-1/index.md
+    - Event Organiser Fes 1 2 Frontend Editing:
+      - Event Organiser Fes 1 2 Frontend Editing: blog/announcements/event-organiser-fes-1-2-frontend-editing/index.md
+    - Event Organiser Fes 1 3:
+      - Event Organiser Fes 1 3: blog/announcements/event-organiser-fes-1-3/index.md
+    - Event Organiser Ical 1 4 1 Released:
+      - Event Organiser Ical 1 4 1 Released: blog/announcements/event-organiser-ical-1-4-1-released/index.md
+    - Event Organiser Ical Sync 1 4 0:
+      - Event Organiser Ical Sync 1 4 0: blog/announcements/event-organiser-ical-sync-1-4-0/index.md
+    - Event Organiser Ical Sync 2 1 0:
+      - Event Organiser Ical Sync 2 1 0: blog/announcements/event-organiser-ical-sync-2-1-0/index.md
+    - Event Organiser Ical Sync 2 3 0:
+      - Event Organiser Ical Sync 2 3 0: blog/announcements/event-organiser-ical-sync-2-3-0/index.md
+    - Event Organiser Posterboard 3 0 0:
+      - Event Organiser Posterboard 3 0 0: blog/announcements/event-organiser-posterboard-3-0-0/index.md
+    - Event Organiser Pro 1 10 0:
+      - Event Organiser Pro 1 10 0: blog/announcements/event-organiser-pro-1-10-0/index.md
+    - Event Organiser Pro 1 10 0 Beta 2:
+      - Event Organiser Pro 1 10 0 Beta 2: blog/announcements/event-organiser-pro-1-10-0-beta-2/index.md
+    - Event Organiser Pro 1 10 6:
+      - Event Organiser Pro 1 10 6: blog/announcements/event-organiser-pro-1-10-6/index.md
+    - Event Organiser Pro 1 11 0 Rc1:
+      - Event Organiser Pro 1 11 0 Rc1: blog/announcements/event-organiser-pro-1-11-0-rc1/index.md
+    - Event Organiser Pro 1 11 10 Releases Event Organiser Fes 1 3 9 Release:
+      - Event Organiser Pro 1 11 10 Releases Event Organiser Fes 1 3 9 Release: blog/announcements/event-organiser-pro-1-11-10-releases-event-organiser-fes-1-3-9-release/index.md
+    - Event Organiser Pro 1 11 2:
+      - Event Organiser Pro 1 11 2: blog/announcements/event-organiser-pro-1-11-2/index.md
+    - Event Organiser Pro 1 11 3:
+      - Event Organiser Pro 1 11 3: blog/announcements/event-organiser-pro-1-11-3/index.md
+    - Event Organiser Pro 1 2 Bookees:
+      - Event Organiser Pro 1 2 Bookees: blog/announcements/event-organiser-pro-1-2-bookees/index.md
+    - Event Organiser Pro 1 5:
+      - Event Organiser Pro 1 5: blog/announcements/event-organiser-pro-1-5/index.md
+    - Event Organiser Pro 1 5 2:
+      - Event Organiser Pro 1 5 2: blog/announcements/event-organiser-pro-1-5-2/index.md
+    - Event Organiser Pro 1 6:
+      - Event Organiser Pro 1 6: blog/announcements/event-organiser-pro-1-6/index.md
+    - Event Organiser Pro 1 7:
+      - Event Organiser Pro 1 7: blog/announcements/event-organiser-pro-1-7/index.md
+    - Event Organiser Pro 1 7 1:
+      - Event Organiser Pro 1 7 1: blog/announcements/event-organiser-pro-1-7-1/index.md
+    - Event Organiser Pro 1 8 0:
+      - Event Organiser Pro 1 8 0: blog/announcements/event-organiser-pro-1-8-0/index.md
+    - Event Organiser Pro 2 0 Beta Available:
+      - Event Organiser Pro 2 0 Beta Available: blog/announcements/event-organiser-pro-2-0-beta-available/index.md
+    - Event Organiser Pro V3:
+      - Event Organiser Pro V3: blog/announcements/event-organiser-pro-v3/index.md
+    - Event Organiser Ready Themes:
+      - Event Organiser Ready Themes: blog/announcements/event-organiser-ready-themes/index.md
+    - Event Organiser Stripe 2 1 2:
+      - Event Organiser Stripe 2 1 2: blog/announcements/event-organiser-stripe-2-1-2/index.md
+    - Event Organiser Stripe 2 1 3:
+      - Event Organiser Stripe 2 1 3: blog/announcements/event-organiser-stripe-2-1-3/index.md
+    - Event Organiser Wordpress 4 2:
+      - Event Organiser Wordpress 4 2: blog/announcements/event-organiser-wordpress-4-2/index.md
+    - Fes 1 3 5 Security Release:
+      - Fes 1 3 5 Security Release: blog/announcements/fes-1-3-5-security-release/index.md
+    - Front End Event Submissions:
+      - Front End Event Submissions: blog/announcements/front-end-event-submissions/index.md
+    - Google Checkout Free Add On:
+      - Google Checkout Free Add On: blog/announcements/google-checkout-free-add-on/index.md
+    - Google Maps Now Requires Api Key:
+      - Google Maps Now Requires Api Key: blog/announcements/google-maps-now-requires-api-key/index.md
+    - Hook Documentation:
+      - Hook Documentation: blog/announcements/hook-documentation/index.md
+    - Ical Sync:
+      - Ical Sync: blog/announcements/ical-sync/index.md
+    - Ical Sync 1 1 Released:
+      - Ical Sync 1 1 Released: blog/announcements/ical-sync-1-1-released/index.md
+    - Ical Sync 1 2 Released:
+      - Ical Sync 1 2 Released: blog/announcements/ical-sync-1-2-released/index.md
+    - Paypal Auto Confirmation:
+      - Paypal Auto Confirmation: blog/announcements/paypal-auto-confirmation/index.md
+    - Paypal Pro Beta Testing:
+      - Paypal Pro Beta Testing: blog/announcements/paypal-pro-beta-testing/index.md
+    - Paypal Security Update:
+      - Paypal Security Update: blog/announcements/paypal-security-update/index.md
+    - Pro 1 1 Whats New:
+      - Pro 1 1 Whats New: blog/announcements/pro-1-1-whats-new/index.md
+    - Pro 1 6 Released:
+      - Pro 1 6 Released: blog/announcements/pro-1-6-released/index.md
+    - Stripe 2 0 Ical Sync 2 0 Update:
+      - Stripe 2 0 Ical Sync 2 0 Update: blog/announcements/stripe-2-0-ical-sync-2-0-update/index.md
+    - Stripe Now Beta Testing:
+      - Stripe Now Beta Testing: blog/announcements/stripe-now-beta-testing/index.md
+    - Strong Customer Authentication:
+      - Strong Customer Authentication: blog/announcements/strong-customer-authentication/index.md
+    - Vatmoss Price Rises Expected:
+      - Vatmoss Price Rises Expected: blog/announcements/vatmoss-price-rises-expected/index.md
+    - Version 1 3 What To Expect:
+      - Version 1 3 What To Expect: blog/announcements/version-1-3-what-to-expect/index.md
+    - Version 1 4 What To Expect:
+      - Version 1 4 What To Expect: blog/announcements/version-1-4-what-to-expect/index.md
+    - Xss Vulnerability Event Organiser Extensions:
+      - Xss Vulnerability Event Organiser Extensions: blog/announcements/xss-vulnerability-event-organiser-extensions/index.md
+  - Author:
+    - Stephenharris:
+      - Stephenharris: blog/author/stephenharris/index.md
+  - Category:
+    - Announcements:
+      - Announcements: blog/category/announcements/index.md
+    - Tutorial:
+      - Tutorial: blog/category/tutorial/index.md
+    - Uncategorized:
+      - Uncategorized: blog/category/uncategorized/index.md
+  - Tag:
+    - 1 7:
+      - 1 7: blog/tag/1-7/index.md
+    - 3Ds2:
+      - 3Ds2: blog/tag/3ds2/index.md
+    - Add On:
+      - Add On: blog/tag/add-on/index.md
+    - Affiliate:
+      - Affiliate: blog/tag/affiliate/index.md
+    - Announcements:
+      - Announcements: blog/tag/announcements/index.md
+    - Attendee Questions:
+      - Attendee Questions: blog/tag/attendee-questions/index.md
+    - Bookee:
+      - Bookee: blog/tag/bookee/index.md
+    - Booking:
+      - Booking: blog/tag/booking/index.md
+    - Booking Forms:
+      - Booking Forms: blog/tag/booking-forms/index.md
+    - Booking Meta:
+      - Booking Meta: blog/tag/booking-meta/index.md
+    - Booking Status:
+      - Booking Status: blog/tag/booking-status/index.md
+    - Checkout:
+      - Checkout: blog/tag/checkout/index.md
+    - Codex:
+      - Codex: blog/tag/codex/index.md
+    - Colors:
+      - Colors: blog/tag/colors/index.md
+    - Colours:
+      - Colours: blog/tag/colours/index.md
+    - Cron:
+      - Cron: blog/tag/cron/index.md
+    - Css:
+      - Css: blog/tag/css/index.md
+    - Discount Codes:
+      - Discount Codes: blog/tag/discount-codes/index.md
+    - Email:
+      - Email: blog/tag/email/index.md
+    - Event Category:
+      - Event Category: blog/tag/event-category/index.md
+    - Event Colors:
+      - Event Colors: blog/tag/event-colors/index.md
+    - Event Organiser Fes:
+      - Event Organiser Fes: blog/tag/event-organiser-fes/index.md
+    - Gateway:
+      - Gateway: blog/tag/gateway/index.md
+    - Google:
+      - Google: blog/tag/google/index.md
+    - Google Calendar:
+      - Google Calendar: blog/tag/google-calendar/index.md
+    - Google Map:
+      - Google Map: blog/tag/google-map/index.md
+    - Google Maps:
+      - Google Maps: blog/tag/google-maps/index.md
+    - Guest Bookings:
+      - Guest Bookings: blog/tag/guest-bookings/index.md
+    - Hook:
+      - Hook: blog/tag/hook/index.md
+    - Ical:
+      - Ical: blog/tag/ical/index.md
+    - Icon:
+      - Icon: blog/tag/icon/index.md
+    - Import:
+      - Import: blog/tag/import/index.md
+    - Map:
+      - Map: blog/tag/map/index.md
+    - Menu:
+      - Menu: blog/tag/menu/index.md
+    - Offline:
+      - Offline: blog/tag/offline/index.md
+    - Page:
+      - Page: blog/tag/page/index.md
+    - Paypal:
+      - Paypal: blog/tag/paypal/index.md
+    - Psd2:
+      - Psd2: blog/tag/psd2/index.md
+    - Receipt:
+      - Receipt: blog/tag/receipt/index.md
+    - Redirect:
+      - Redirect: blog/tag/redirect/index.md
+    - Release:
+      - Release: blog/tag/release/index.md
+    - Release Event Organiser:
+      - Release Event Organiser: blog/tag/release-event-organiser/index.md
+    - Release Pro:
+      - Release Pro: blog/tag/release-pro/index.md
+    - Sca:
+      - Sca: blog/tag/sca/index.md
+    - Stripe:
+      - Stripe: blog/tag/stripe/index.md
+    - Styling:
+      - Styling: blog/tag/styling/index.md
+    - Templates:
+      - Templates: blog/tag/templates/index.md
+    - Theme:
+      - Theme: blog/tag/theme/index.md
+    - Theme Compatability:
+      - Theme Compatability: blog/tag/theme-compatability/index.md
+    - Ticket Questions:
+      - Ticket Questions: blog/tag/ticket-questions/index.md
+    - Venue:
+      - Venue: blog/tag/venue/index.md
+  - Tutorial:
+    - Adding Alternative Locations For Templates:
+      - Adding Alternative Locations For Templates: blog/tutorial/adding-alternative-locations-for-templates/index.md
+    - Adding Event Colour To Your Menu:
+      - Adding Event Colour To Your Menu: blog/tutorial/adding-event-colour-to-your-menu/index.md
+    - Adding Your Own Payment Gateway:
+      - Adding Your Own Payment Gateway: blog/tutorial/adding-your-own-payment-gateway/index.md
+    - Adding Your Own Payment Gateway 2:
+      - Adding Your Own Payment Gateway 2: blog/tutorial/adding-your-own-payment-gateway-2/index.md
+    - Attendee Questions:
+      - Attendee Questions: blog/tutorial/attendee-questions/index.md
+    - Automatically Redirecting Users Back To Your Site Paypal:
+      - Automatically Redirecting Users Back To Your Site Paypal: blog/tutorial/automatically-redirecting-users-back-to-your-site-paypal/index.md
+    - Change Which Gateways Are Enabled For An Event:
+      - Change Which Gateways Are Enabled For An Event: blog/tutorial/change-which-gateways-are-enabled-for-an-event/index.md
+    - Changing The Venue Map Icon:
+      - Changing The Venue Map Icon: blog/tutorial/changing-the-venue-map-icon/index.md
+    - Colour Events According To Venue:
+      - Colour Events According To Venue: blog/tutorial/colour-events-according-to-venue/index.md
+    - Creating Your Own Events Page:
+      - Creating Your Own Events Page: blog/tutorial/creating-your-own-events-page/index.md
+    - Creating Your Own Shortcodes:
+      - Creating Your Own Shortcodes: blog/tutorial/creating-your-own-shortcodes/index.md
+    - Detecting Booking Changes Status:
+      - Detecting Booking Changes Status: blog/tutorial/detecting-booking-changes-status/index.md
+    - Displaying Different Gateways Different Events:
+      - Displaying Different Gateways Different Events: blog/tutorial/displaying-different-gateways-different-events/index.md
+    - Emailing Venues:
+      - Emailing Venues: blog/tutorial/emailing-venues/index.md
+    - Hello Tutorials:
+      - Hello Tutorials: blog/tutorial/hello-tutorials/index.md
+    - How To Change The Return Url Paypal:
+      - How To Change The Return Url Paypal: blog/tutorial/how-to-change-the-return-url-paypal/index.md
+    - Importing An Ical Feed From Google:
+      - Importing An Ical Feed From Google: blog/tutorial/importing-an-ical-feed-from-google/index.md
+    - Including An Event Date In The Post Slug:
+      - Including An Event Date In The Post Slug: blog/tutorial/including-an-event-date-in-the-post-slug/index.md
+    - Including Custom Fields Confirmation E Mail:
+      - Including Custom Fields Confirmation E Mail: blog/tutorial/including-custom-fields-confirmation-e-mail/index.md
+    - Limit Bookings To One Ticket:
+      - Limit Bookings To One Ticket: blog/tutorial/limit-bookings-to-one-ticket/index.md
+    - Restricting Bookings User Role:
+      - Restricting Bookings User Role: blog/tutorial/restricting-bookings-user-role/index.md
+    - Scheduling Reminders With Wp Cron Jobs:
+      - Scheduling Reminders With Wp Cron Jobs: blog/tutorial/scheduling-reminders-with-wp-cron-jobs/index.md
+    - Sending An Email After An Offline Booking:
+      - Sending An Email After An Offline Booking: blog/tutorial/sending-an-email-after-an-offline-booking/index.md
+    - Style Google Map:
+      - Style Google Map: blog/tutorial/style-google-map/index.md
+    - Style Your Paypal Payment Page:
+      - Style Your Paypal Payment Page: blog/tutorial/style-your-paypal-payment-page/index.md
+    - Using Cron Jobs Import Ical Feeds:
+      - Using Cron Jobs Import Ical Feeds: blog/tutorial/using-cron-jobs-import-ical-feeds/index.md
+    - Using Event Colours In Your Theme:
+      - Using Event Colours In Your Theme: blog/tutorial/using-event-colours-in-your-theme/index.md
+    - Using Form Api Add Additional Fields:
+      - Using Form Api Add Additional Fields: blog/tutorial/using-form-api-add-additional-fields/index.md
+    - Where Should I Put Code From The Tutorials:
+      - Where Should I Put Code From The Tutorials: blog/tutorial/where-should-i-put-code-from-the-tutorials/index.md
+  - Uncategorized:
+    - 1 6 Released:
+      - 1 6 Released: blog/uncategorized/1-6-released/index.md
+    - 1 7 Ready For Beta Testers Translators:
+      - 1 7 Ready For Beta Testers Translators: blog/uncategorized/1-7-ready-for-beta-testers-translators/index.md
+    - Event Organiser Wordpress 4 4:
+      - Event Organiser Wordpress 4 4: blog/uncategorized/event-organiser-wordpress-4-4/index.md
+    - Hello World:
+      - Hello World: blog/uncategorized/hello-world/index.md
+    - New Default Templates In 1 7:
+      - New Default Templates In 1 7: blog/uncategorized/new-default-templates-in-1-7/index.md
+    - Pro 1 5 Released:
+      - Pro 1 5 Released: blog/uncategorized/pro-1-5-released/index.md
+- Faq:
+  - Overview: faq/index.md
+- Pro Features:
+  - Overview: pro-features/index.md
+  - Basic Config:
+    - Basic Config: pro-features/basic-config/index.md
+  - Booking Form Customiser:
+    - Booking Form Customiser: pro-features/booking-form-customiser/index.md
+  - E Mailing Bookees:
+    - E Mailing Bookees: pro-features/e-mailing-bookees/index.md
+  - Event Venue Queries:
+    - Event Venue Queries: pro-features/event-venue-queries/index.md
+  - Flexible Ticket Options:
+    - Flexible Ticket Options: pro-features/flexible-ticket-options/index.md
+  - Managing Your Bookings:
+    - Managing Your Bookings: pro-features/managing-your-bookings/index.md
+  - Payment Gateways:
+    - Payment Gateways: pro-features/payment-gateways/index.md
+  - Shortcodes:
+    - Shortcodes: pro-features/shortcodes/index.md
+    - Booking Form Shortcode:
+      - Booking Form Shortcode: pro-features/shortcodes/booking-form-shortcode/index.md
+    - Booking History Shortcode:
+      - Booking History Shortcode: pro-features/shortcodes/booking-history-shortcode/index.md
+    - Events Current User Is Attending:
+      - Events Current User Is Attending: pro-features/shortcodes/events-current-user-is-attending/index.md
+  - Venue Custom Fields:
+    - Venue Custom Fields: pro-features/venue-custom-fields/index.md
+  - Venue Thumbnails:
+    - Venue Thumbnails: pro-features/venue-thumbnails/index.md
+  - View Edit A Booking:
+    - View Edit A Booking: pro-features/view-edit-a-booking/index.md
+- API:
+  - Overview: codex/index.md
+  - Packages:
+    - Admin.Calendar: codex/packages/admin.calendar/index.md
+    - Booking.Form: codex/packages/booking.form/index.md
+    - Booking.Form.Template.Functions: codex/packages/booking.form.template.functions/index.md
+    - Booking.Functions: codex/packages/booking.functions/index.md
+    - Booking.Status: codex/packages/booking.status/index.md
+    - Deprecated: codex/packages/deprecated/index.md
+    - Event.Date.Functions: codex/packages/event.date.functions/index.md
+    - Event.Functions: codex/packages/event.functions/index.md
+    - Event.Query.Functions: codex/packages/event.query.functions/index.md
+    - Fullcalendar: codex/packages/fullCalendar/index.md
+    - General.Functions: codex/packages/general.functions/index.md
+    - Ical.Functions: codex/packages/ical.functions/index.md
+    - Payment.Gateway: codex/packages/payment.gateway/index.md
+    - Template.Functions: codex/packages/template.functions/index.md
+    - Ticket.Functions: codex/packages/ticket.functions/index.md
+    - User.Booking.Functions: codex/packages/user.booking.functions/index.md
+    - Utility.Functions: codex/packages/utility.functions/index.md
+    - Venue.Functions: codex/packages/venue.functions/index.md
+  - Functions:
+    - eo_add_booking_ticket_meta: codex/functions/eo_add_booking_ticket_meta/index.md
+    - eo_add_venue_meta: codex/functions/eo_add_venue_meta/index.md
+    - eo_array_combine_assoc: codex/functions/eo_array_combine_assoc/index.md
+    - eo_array_key_whitelist: codex/functions/eo_array_key_whitelist/index.md
+    - eo_blog_is_24: codex/functions/eo_blog_is_24/index.md
+    - eo_blog_is_using_ordinal: codex/functions/eo_blog_is_using_ordinal/index.md
+    - eo_booking_form_ticket_data_attr: codex/functions/eo_booking_form_ticket_data_attr/index.md
+    - eo_break_occurrence: codex/functions/eo_break_occurrence/index.md
+    - eo_cancel_booking: codex/functions/eo_cancel_booking/index.md
+    - eo_check_datetime: codex/functions/eo_check_datetime/index.md
+    - eo_color_luminance: codex/functions/eo_color_luminance/index.md
+    - eo_confirm_booking: codex/functions/eo_confirm_booking/index.md
+    - eo_date_interval: codex/functions/eo_date_interval/index.md
+    - eo_delete_booking: codex/functions/eo_delete_booking/index.md
+    - eo_delete_booking_ticket_meta: codex/functions/eo_delete_booking_ticket_meta/index.md
+    - eo_delete_event_occurrences: codex/functions/eo_delete_event_occurrences/index.md
+    - eo_delete_venue: codex/functions/eo_delete_venue/index.md
+    - eo_delete_venue_meta: codex/functions/eo_delete_venue_meta/index.md
+    - eo_delete_venue_thumbnail: codex/functions/eo_delete_venue_thumbnail/index.md
+    - eo_enqueue_style: codex/functions/eo_enqueue_style/index.md
+    - eo_event_color: codex/functions/eo_event_color/index.md
+    - eo_form_select_month: codex/functions/eo_form_select_month/index.md
+    - eo_form_select_year: codex/functions/eo_form_select_year/index.md
+    - eo_format_date: codex/functions/eo_format_date/index.md
+    - eo_format_datetime: codex/functions/eo_format_datetime/index.md
+    - eo_format_datetime_range: codex/functions/eo_format_datetime_range/index.md
+    - eo_format_event_occurrence: codex/functions/eo_format_event_occurrence/index.md
+    - eo_format_price: codex/functions/eo_format_price/index.md
+    - eo_get_add_to_google_link: codex/functions/eo_get_add_to_google_link/index.md
+    - eo_get_admin_email: codex/functions/eo_get_admin_email/index.md
+    - eo_get_blog_timezone: codex/functions/eo_get_blog_timezone/index.md
+    - eo_get_booking_date: codex/functions/eo_get_booking_date/index.md
+    - eo_get_booking_event_start_date: codex/functions/eo_get_booking_event_start_date/index.md
+    - eo_get_booking_form: codex/functions/eo_get_booking_form/index.md
+    - eo_get_booking_form_quantity_placholder: codex/functions/eo_get_booking_form_quantity_placholder/index.md
+    - eo_get_booking_form_total_placholder: codex/functions/eo_get_booking_form_total_placholder/index.md
+    - eo_get_booking_meta: codex/functions/eo_get_booking_meta/index.md
+    - eo_get_booking_notification_email: codex/functions/eo_get_booking_notification_email/index.md
+    - eo_get_booking_occurrence_picker: codex/functions/eo_get_booking_occurrence_picker/index.md
+    - eo_get_booking_status: codex/functions/eo_get_booking_status/index.md
+    - eo_get_booking_statuses: codex/functions/eo_get_booking_statuses/index.md
+    - eo_get_booking_ticket_meta: codex/functions/eo_get_booking_ticket_meta/index.md
+    - eo_get_booking_tickets: codex/functions/eo_get_booking_tickets/index.md
+    - eo_get_booking_tickets_cid: codex/functions/eo_get_booking_tickets_cid/index.md
+    - eo_get_bookings: codex/functions/eo_get_bookings/index.md
+    - eo_get_category_color: codex/functions/eo_get_category_color/index.md
+    - eo_get_category_meta: codex/functions/eo_get_category_meta/index.md
+    - eo_get_confirmed_booking_statuses: codex/functions/eo_get_confirmed_booking_statuses/index.md
+    - eo_get_currencies: codex/functions/eo_get_currencies/index.md
+    - eo_get_currency_symbol: codex/functions/eo_get_currency_symbol/index.md
+    - eo_get_current_occurrence_of: codex/functions/eo_get_current_occurrence_of/index.md
+    - eo_get_event_archive_date: codex/functions/eo_get_event_archive_date/index.md
+    - eo_get_event_archive_link: codex/functions/eo_get_event_archive_link/index.md
+    - eo_get_event_capacity: codex/functions/eo_get_event_capacity/index.md
+    - eo_get_event_category_feed: codex/functions/eo_get_event_category_feed/index.md
+    - eo_get_event_classes: codex/functions/eo_get_event_classes/index.md
+    - eo_get_event_color: codex/functions/eo_get_event_color/index.md
+    - eo_get_event_datetime_format: codex/functions/eo_get_event_datetime_format/index.md
+    - eo_get_event_fullcalendar: codex/functions/eo_get_event_fullcalendar/index.md
+    - eo_get_event_schedule: codex/functions/eo_get_event_schedule/index.md
+    - eo_get_event_search_form: codex/functions/eo_get_event_search_form/index.md
+    - eo_get_event_textcolor: codex/functions/eo_get_event_textcolor/index.md
+    - eo_get_event_tickets: codex/functions/eo_get_event_tickets/index.md
+    - eo_get_event_tickets_on_sale: codex/functions/eo_get_event_tickets_on_sale/index.md
+    - eo_get_event_uid: codex/functions/eo_get_event_uid/index.md
+    - eo_get_event_venue_feed: codex/functions/eo_get_event_venue_feed/index.md
+    - eo_get_events: codex/functions/eo_get_events/index.md
+    - eo_get_events_feed: codex/functions/eo_get_events_feed/index.md
+    - eo_get_events_user_is_attending: codex/functions/eo_get_events_user_is_attending/index.md
+    - eo_get_next_occurrence: codex/functions/eo_get_next_occurrence/index.md
+    - eo_get_next_occurrence_of: codex/functions/eo_get_next_occurrence_of/index.md
+    - eo_get_permalink: codex/functions/eo_get_permalink/index.md
+    - eo_get_remaining_tickets_count: codex/functions/eo_get_remaining_tickets_count/index.md
+    - eo_get_reoccurence: codex/functions/eo_get_reoccurence/index.md
+    - eo_get_reoccurrence: codex/functions/eo_get_reoccurrence/index.md
+    - eo_get_reserved_booking_statuses: codex/functions/eo_get_reserved_booking_statuses/index.md
+    - eo_get_schedule_end: codex/functions/eo_get_schedule_end/index.md
+    - eo_get_schedule_last: codex/functions/eo_get_schedule_last/index.md
+    - eo_get_schedule_start: codex/functions/eo_get_schedule_start/index.md
+    - eo_get_template_part: codex/functions/eo_get_template_part/index.md
+    - eo_get_the_GoogleLink: codex/functions/eo_get_the_GoogleLink/index.md
+    - eo_get_the_end: codex/functions/eo_get_the_end/index.md
+    - eo_get_the_occurrence: codex/functions/eo_get_the_occurrence/index.md
+    - eo_get_the_occurrence_id: codex/functions/eo_get_the_occurrence_id/index.md
+    - eo_get_the_occurrences: codex/functions/eo_get_the_occurrences/index.md
+    - eo_get_the_occurrences_of: codex/functions/eo_get_the_occurrences_of/index.md
+    - eo_get_the_start: codex/functions/eo_get_the_start/index.md
+    - eo_get_the_venues: codex/functions/eo_get_the_venues/index.md
+    - eo_get_ticket: codex/functions/eo_get_ticket/index.md
+    - eo_get_user_booking_history: codex/functions/eo_get_user_booking_history/index.md
+    - eo_get_user_id_by: codex/functions/eo_get_user_id_by/index.md
+    - eo_get_venue: codex/functions/eo_get_venue/index.md
+    - eo_get_venue_address: codex/functions/eo_get_venue_address/index.md
+    - eo_get_venue_by: codex/functions/eo_get_venue_by/index.md
+    - eo_get_venue_description: codex/functions/eo_get_venue_description/index.md
+    - eo_get_venue_excerpt: codex/functions/eo_get_venue_excerpt/index.md
+    - eo_get_venue_id_by_slugorid: codex/functions/eo_get_venue_id_by_slugorid/index.md
+    - eo_get_venue_lat: codex/functions/eo_get_venue_lat/index.md
+    - eo_get_venue_latlng: codex/functions/eo_get_venue_latlng/index.md
+    - eo_get_venue_link: codex/functions/eo_get_venue_link/index.md
+    - eo_get_venue_lng: codex/functions/eo_get_venue_lng/index.md
+    - eo_get_venue_map: codex/functions/eo_get_venue_map/index.md
+    - eo_get_venue_meta: codex/functions/eo_get_venue_meta/index.md
+    - eo_get_venue_name: codex/functions/eo_get_venue_name/index.md
+    - eo_get_venue_permastructure: codex/functions/eo_get_venue_permastructure/index.md
+    - eo_get_venue_slug: codex/functions/eo_get_venue_slug/index.md
+    - eo_get_venue_thumbnail: codex/functions/eo_get_venue_thumbnail/index.md
+    - eo_get_venue_thumbnail_id: codex/functions/eo_get_venue_thumbnail_id/index.md
+    - eo_get_venues: codex/functions/eo_get_venues/index.md
+    - eo_insert_booking: codex/functions/eo_insert_booking/index.md
+    - eo_insert_event: codex/functions/eo_insert_event/index.md
+    - eo_insert_venue: codex/functions/eo_insert_venue/index.md
+    - eo_is_all_day: codex/functions/eo_is_all_day/index.md
+    - eo_is_allday: codex/functions/eo_is_allday/index.md
+    - eo_is_event_archive: codex/functions/eo_is_event_archive/index.md
+    - eo_is_event_free: codex/functions/eo_is_event_free/index.md
+    - eo_is_event_taxonomy: codex/functions/eo_is_event_taxonomy/index.md
+    - eo_is_multi_event_organiser: codex/functions/eo_is_multi_event_organiser/index.md
+    - eo_list_pluck_key_value: codex/functions/eo_list_pluck_key_value/index.md
+    - eo_locate_template: codex/functions/eo_locate_template/index.md
+    - eo_login_by_email: codex/functions/eo_login_by_email/index.md
+    - eo_next_occurrence: codex/functions/eo_next_occurrence/index.md
+    - eo_number_events_user_is_attending: codex/functions/eo_number_events_user_is_attending/index.md
+    - eo_php2jquerydate: codex/functions/eo_php2jquerydate/index.md
+    - eo_php2xdate: codex/functions/eo_php2xdate/index.md
+    - eo_php_to_moment: codex/functions/eo_php_to_moment/index.md
+    - eo_recurs: codex/functions/eo_recurs/index.md
+    - eo_register_booking_status: codex/functions/eo_register_booking_status/index.md
+    - eo_register_style: codex/functions/eo_register_style/index.md
+    - eo_remote_geocode: codex/functions/eo_remote_geocode/index.md
+    - eo_reoccurs: codex/functions/eo_reoccurs/index.md
+    - eo_restore_booking: codex/functions/eo_restore_booking/index.md
+    - eo_sanitize_name: codex/functions/eo_sanitize_name/index.md
+    - eo_schedule_end: codex/functions/eo_schedule_end/index.md
+    - eo_schedule_last: codex/functions/eo_schedule_last/index.md
+    - eo_schedule_start: codex/functions/eo_schedule_start/index.md
+    - eo_set_venue_thumbnail: codex/functions/eo_set_venue_thumbnail/index.md
+    - eo_signup_form: codex/functions/eo_signup_form/index.md
+    - eo_the_end: codex/functions/eo_the_end/index.md
+    - eo_the_start: codex/functions/eo_the_start/index.md
+    - eo_update_booking_ticket_meta: codex/functions/eo_update_booking_ticket_meta/index.md
+    - eo_update_event: codex/functions/eo_update_event/index.md
+    - eo_update_venue: codex/functions/eo_update_venue/index.md
+    - eo_update_venue_meta: codex/functions/eo_update_venue_meta/index.md
+    - eo_user_has_bookings: codex/functions/eo_user_has_bookings/index.md
+    - eo_venue_description: codex/functions/eo_venue_description/index.md
+    - eo_venue_has_latlng: codex/functions/eo_venue_has_latlng/index.md
+    - eo_venue_lat: codex/functions/eo_venue_lat/index.md
+    - eo_venue_link: codex/functions/eo_venue_link/index.md
+    - eo_venue_lng: codex/functions/eo_venue_lng/index.md
+    - eo_venue_name: codex/functions/eo_venue_name/index.md
+    - from_camel_case: codex/functions/from_camel_case/index.md
+  - Classes:
+    - EO_AbstractCSV: codex/classes/EO_AbstractCSV/index.md
+    - EO_Bookable_CapacityException: codex/classes/EO_Bookable_CapacityException/index.md
+    - EO_Bookable_Event: codex/classes/EO_Bookable_Event/index.md
+    - EO_Bookable_EventOccurrence: codex/classes/EO_Bookable_EventOccurrence/index.md
+    - EO_Bookable_EventSeries: codex/classes/EO_Bookable_EventSeries/index.md
+    - EO_Bookee: codex/classes/EO_Bookee/index.md
+    - EO_Bookee_Guest: codex/classes/EO_Bookee_Guest/index.md
+    - EO_Bookee_Storage: codex/classes/EO_Bookee_Storage/index.md
+    - EO_Bookee_WPUser: codex/classes/EO_Bookee_WPUser/index.md
+    - EO_Booking: codex/classes/EO_Booking/index.md
+    - EO_Booking_CSV: codex/classes/EO_Booking_CSV/index.md
+    - EO_Booking_Factory: codex/classes/EO_Booking_Factory/index.md
+    - EO_Booking_Form: codex/classes/EO_Booking_Form/index.md
+    - EO_Booking_Form_Element: codex/classes/EO_Booking_Form_Element/index.md
+    - EO_Booking_Form_Element_AttendeeQuestions_View: codex/classes/EO_Booking_Form_Element_AttendeeQuestions_View/index.md
+    - EO_Booking_Form_Element_Factory: codex/classes/EO_Booking_Form_Element_Factory/index.md
+    - EO_Booking_Form_Element_Google_Recaptcha: codex/classes/EO_Booking_Form_Element_Google_Recaptcha/index.md
+    - EO_Booking_Form_Element_Google_Recaptcha_View: codex/classes/EO_Booking_Form_Element_Google_Recaptcha_View/index.md
+    - EO_Booking_Form_Element_Total: codex/classes/EO_Booking_Form_Element_Total/index.md
+    - EO_Booking_Form_Element_Total_View: codex/classes/EO_Booking_Form_Element_Total_View/index.md
+    - EO_Booking_Form_Element_View: codex/classes/EO_Booking_Form_Element_View/index.md
+    - EO_Booking_Form_Elements_View: codex/classes/EO_Booking_Form_Elements_View/index.md
+    - EO_Booking_Form_Factory: codex/classes/EO_Booking_Form_Factory/index.md
+    - EO_Booking_Form_JSON_Visitor: codex/classes/EO_Booking_Form_JSON_Visitor/index.md
+    - EO_Booking_Form_Save_Visitor: codex/classes/EO_Booking_Form_Save_Visitor/index.md
+    - EO_Booking_Form_Validate_Visitor: codex/classes/EO_Booking_Form_Validate_Visitor/index.md
+    - EO_Booking_Form_View: codex/classes/EO_Booking_Form_View/index.md
+    - EO_Booking_Form_Visitor: codex/classes/EO_Booking_Form_Visitor/index.md
+    - EO_Booking_Grouped_Ticket: codex/classes/EO_Booking_Grouped_Ticket/index.md
+    - EO_Booking_Query: codex/classes/EO_Booking_Query/index.md
+    - EO_Booking_Status: codex/classes/EO_Booking_Status/index.md
+    - EO_Booking_Status_Confirmed: codex/classes/EO_Booking_Status_Confirmed/index.md
+    - EO_Booking_Status_Reserved: codex/classes/EO_Booking_Status_Reserved/index.md
+    - EO_Booking_Status_Unreserved: codex/classes/EO_Booking_Status_Unreserved/index.md
+    - EO_Booking_Storage: codex/classes/EO_Booking_Storage/index.md
+    - EO_Booking_Ticket: codex/classes/EO_Booking_Ticket/index.md
+    - EO_Booking_Ticket_CSV: codex/classes/EO_Booking_Ticket_CSV/index.md
+    - EO_Booking_Ticket_Factory: codex/classes/EO_Booking_Ticket_Factory/index.md
+    - EO_Booking_Ticket_Query: codex/classes/EO_Booking_Ticket_Query/index.md
+    - EO_Booking_Ticket_Storage: codex/classes/EO_Booking_Ticket_Storage/index.md
+    - EO_Calendar_Widget: codex/classes/EO_Calendar_Widget/index.md
+    - EO_Currency: codex/classes/EO_Currency/index.md
+    - EO_Date_Range: codex/classes/EO_Date_Range/index.md
+    - EO_Email_Template_Tag_Registry: codex/classes/EO_Email_Template_Tag_Registry/index.md
+    - EO_Event_List_Widget: codex/classes/EO_Event_List_Widget/index.md
+    - EO_Event_Ticket_Type: codex/classes/EO_Event_Ticket_Type/index.md
+    - EO_Events_Agenda_Widget: codex/classes/EO_Events_Agenda_Widget/index.md
+    - EO_Export_BatchController: codex/classes/EO_Export_BatchController/index.md
+    - EO_Export_Booking_Controller: codex/classes/EO_Export_Booking_Controller/index.md
+    - EO_Export_Booking_Ticket_Controller: codex/classes/EO_Export_Booking_Ticket_Controller/index.md
+    - EO_Export_Controller: codex/classes/EO_Export_Controller/index.md
+    - EO_Export_SimpleController: codex/classes/EO_Export_SimpleController/index.md
+    - EO_ICAL_Parser: codex/classes/EO_ICAL_Parser/index.md
+    - EO_Money: codex/classes/EO_Money/index.md
+    - EO_Payment_Gateway: codex/classes/EO_Payment_Gateway/index.md
+    - EO_Query_Result: codex/classes/EO_Query_Result/index.md
+    - EO_Theme_Compatabilty: codex/classes/EO_Theme_Compatabilty/index.md
+    - EO_Venue_List_Table: codex/classes/EO_Venue_List_Table/index.md
+    - EO_Walker_TaxonomyDropdown: codex/classes/EO_Walker_TaxonomyDropdown/index.md
+    - EO_Widget_Categories: codex/classes/EO_Widget_Categories/index.md
+    - EventOrganiser_Debugger: codex/classes/EventOrganiser_Debugger/index.md
+    - Event_Organiser_Im_Export: codex/classes/Event_Organiser_Im_Export/index.md
+  - Hooks:
+    - eventorganiser_additional_event_meta: codex/hooks/eventorganiser_additional_event_meta/index.md
+    - eventorganiser_admin_cal_summary: codex/hooks/eventorganiser_admin_cal_summary/index.md
+    - eventorganiser_admin_email: codex/hooks/eventorganiser_admin_email/index.md
+    - eventorganiser_admin_fullcalendar_event: codex/hooks/eventorganiser_admin_fullcalendar_event/index.md
+    - eventorganiser_blog_is_24: codex/hooks/eventorganiser_blog_is_24/index.md
+    - eventorganiser_blog_is_using_ordinal: codex/hooks/eventorganiser_blog_is_using_ordinal/index.md
+    - eventorganiser_bookable_occurrences: codex/hooks/eventorganiser_bookable_occurrences/index.md
+    - eventorganiser_bookee_username: codex/hooks/eventorganiser_bookee_username/index.md
+    - eventorganiser_booking_closed: codex/hooks/eventorganiser_booking_closed/index.md
+    - eventorganiser_booking_confirmed_email_attachments: codex/hooks/eventorganiser_booking_confirmed_email_attachments/index.md
+    - eventorganiser_booking_confirmed_email_body: codex/hooks/eventorganiser_booking_confirmed_email_body/index.md
+    - eventorganiser_booking_confirmed_email_headers: codex/hooks/eventorganiser_booking_confirmed_email_headers/index.md
+    - eventorganiser_booking_confirmed_email_subject: codex/hooks/eventorganiser_booking_confirmed_email_subject/index.md
+    - eventorganiser_booking_confirmed_email_template: codex/hooks/eventorganiser_booking_confirmed_email_template/index.md
+    - eventorganiser_booking_history_header_after: codex/hooks/eventorganiser_booking_history_header_after/index.md
+    - eventorganiser_booking_history_header_before: codex/hooks/eventorganiser_booking_history_header_before/index.md
+    - eventorganiser_booking_history_header_row_end: codex/hooks/eventorganiser_booking_history_header_row_end/index.md
+    - eventorganiser_booking_history_header_row_start: codex/hooks/eventorganiser_booking_history_header_row_start/index.md
+    - eventorganiser_booking_login_required: codex/hooks/eventorganiser_booking_login_required/index.md
+    - eventorganiser_booking_metabox_bottom: codex/hooks/eventorganiser_booking_metabox_bottom/index.md
+    - eventorganiser_booking_metabox_post_tickets: codex/hooks/eventorganiser_booking_metabox_post_tickets/index.md
+    - eventorganiser_booking_metabox_pre_tickets: codex/hooks/eventorganiser_booking_metabox_pre_tickets/index.md
+    - eventorganiser_booking_notification_email: codex/hooks/eventorganiser_booking_notification_email/index.md
+    - eventorganiser_booking_pre_total_row: codex/hooks/eventorganiser_booking_pre_total_row/index.md
+    - eventorganiser_booking_ticket_reference: codex/hooks/eventorganiser_booking_ticket_reference/index.md
+    - eventorganiser_booking_tickets_sold_out: codex/hooks/eventorganiser_booking_tickets_sold_out/index.md
+    - eventorganiser_breaking_occurrence_exclude_meta: codex/hooks/eventorganiser_breaking_occurrence_exclude_meta/index.md
+    - eventorganiser_calendar_event_link: codex/hooks/eventorganiser_calendar_event_link/index.md
+    - eventorganiser_can_cancel_booking_before: codex/hooks/eventorganiser_can_cancel_booking_before/index.md
+    - eventorganiser_cancel_booking: codex/hooks/eventorganiser_cancel_booking/index.md
+    - eventorganiser_cancelled_booking: codex/hooks/eventorganiser_cancelled_booking/index.md
+    - eventorganiser_change_booking_occurrence: codex/hooks/eventorganiser_change_booking_occurrence/index.md
+    - eventorganiser_confirm_booking: codex/hooks/eventorganiser_confirm_booking/index.md
+    - eventorganiser_confirmed_booking: codex/hooks/eventorganiser_confirmed_booking/index.md
+    - eventorganiser_created_event: codex/hooks/eventorganiser_created_event/index.md
+    - eventorganiser_delete_booking: codex/hooks/eventorganiser_delete_booking/index.md
+    - eventorganiser_delete_booking_ticket: codex/hooks/eventorganiser_delete_booking_ticket/index.md
+    - eventorganiser_delete_event_occurrences: codex/hooks/eventorganiser_delete_event_occurrences/index.md
+    - eventorganiser_deleted_booking: codex/hooks/eventorganiser_deleted_booking/index.md
+    - eventorganiser_deleted_booking_ticket: codex/hooks/eventorganiser_deleted_booking_ticket/index.md
+    - eventorganiser_enabled_gateways: codex/hooks/eventorganiser_enabled_gateways/index.md
+    - eventorganiser_event_classes: codex/hooks/eventorganiser_event_classes/index.md
+    - eventorganiser_event_color: codex/hooks/eventorganiser_event_color/index.md
+    - eventorganiser_event_map_tooltip: codex/hooks/eventorganiser_event_map_tooltip/index.md
+    - eventorganiser_event_meta_list: codex/hooks/eventorganiser_event_meta_list/index.md
+    - eventorganiser_event_metabox_notice: codex/hooks/eventorganiser_event_metabox_notice/index.md
+    - eventorganiser_event_properties: codex/hooks/eventorganiser_event_properties/index.md
+    - eventorganiser_event_tooltip: codex/hooks/eventorganiser_event_tooltip/index.md
+    - eventorganiser_events_expire_time: codex/hooks/eventorganiser_events_expire_time/index.md
+    - eventorganiser_format_datetime: codex/hooks/eventorganiser_format_datetime/index.md
+    - eventorganiser_format_datetime_string: codex/hooks/eventorganiser_format_datetime_string/index.md
+    - eventorganiser_format_price: codex/hooks/eventorganiser_format_price/index.md
+    - eventorganiser_fullcalendar: codex/hooks/eventorganiser_fullcalendar/index.md
+    - eventorganiser_fullcalendar_event: codex/hooks/eventorganiser_fullcalendar_event/index.md
+    - eventorganiser_fullcalendar_query: codex/hooks/eventorganiser_fullcalendar_query/index.md
+    - eventorganiser_generate_occurrences: codex/hooks/eventorganiser_generate_occurrences/index.md
+    - eventorganiser_get_event_schedule: codex/hooks/eventorganiser_get_event_schedule/index.md
+    - eventorganiser_get_event_ticket_meta: codex/hooks/eventorganiser_get_event_ticket_meta/index.md
+    - eventorganiser_get_event_tickets: codex/hooks/eventorganiser_get_event_tickets/index.md
+    - eventorganiser_get_next_occurrence: codex/hooks/eventorganiser_get_next_occurrence/index.md
+    - eventorganiser_get_permalink: codex/hooks/eventorganiser_get_permalink/index.md
+    - eventorganiser_get_schedule_last: codex/hooks/eventorganiser_get_schedule_last/index.md
+    - eventorganiser_get_schedule_start: codex/hooks/eventorganiser_get_schedule_start/index.md
+    - eventorganiser_get_the_end: codex/hooks/eventorganiser_get_the_end/index.md
+    - eventorganiser_get_the_future_occurrences_of: codex/hooks/eventorganiser_get_the_future_occurrences_of/index.md
+    - eventorganiser_get_the_occurrences_of: codex/hooks/eventorganiser_get_the_occurrences_of/index.md
+    - eventorganiser_get_the_start: codex/hooks/eventorganiser_get_the_start/index.md
+    - eventorganiser_google_maps_url: codex/hooks/eventorganiser_google_maps_url/index.md
+    - eventorganiser_ical_description: codex/hooks/eventorganiser_ical_description/index.md
+    - eventorganiser_insert_event_ticket: codex/hooks/eventorganiser_insert_event_ticket/index.md
+    - eventorganiser_insert_venue: codex/hooks/eventorganiser_insert_venue/index.md
+    - eventorganiser_is_event_query: codex/hooks/eventorganiser_is_event_query/index.md
+    - eventorganiser_is_multi_event_organiser: codex/hooks/eventorganiser_is_multi_event_organiser/index.md
+    - eventorganiser_menu_position: codex/hooks/eventorganiser_menu_position/index.md
+    - eventorganiser_metabox_after_core_fields: codex/hooks/eventorganiser_metabox_after_core_fields/index.md
+    - eventorganiser_new_booking: codex/hooks/eventorganiser_new_booking/index.md
+    - eventorganiser_notify_confirmed_booking: codex/hooks/eventorganiser_notify_confirmed_booking/index.md
+    - eventorganiser_notify_confirmed_booking_message: codex/hooks/eventorganiser_notify_confirmed_booking_message/index.md
+    - eventorganiser_notify_confirmed_booking_subject: codex/hooks/eventorganiser_notify_confirmed_booking_subject/index.md
+    - eventorganiser_notify_new_booking_message: codex/hooks/eventorganiser_notify_new_booking_message/index.md
+    - eventorganiser_notify_new_booking_subject: codex/hooks/eventorganiser_notify_new_booking_subject/index.md
+    - eventorganiser_occurrence_broken: codex/hooks/eventorganiser_occurrence_broken/index.md
+    - eventorganiser_options: codex/hooks/eventorganiser_options/index.md
+    - eventorganiser_post_booking_history: codex/hooks/eventorganiser_post_booking_history/index.md
+    - eventorganiser_pre_booking_history: codex/hooks/eventorganiser_pre_booking_history/index.md
+    - eventorganiser_pre_break_occurrence: codex/hooks/eventorganiser_pre_break_occurrence/index.md
+    - eventorganiser_pre_event_content: codex/hooks/eventorganiser_pre_event_content/index.md
+    - eventorganiser_pre_insert_venue: codex/hooks/eventorganiser_pre_insert_venue/index.md
+    - eventorganiser_register_taxonomy_event.category: codex/hooks/eventorganiser_register_taxonomy_event.category/index.md
+    - eventorganiser_register_taxonomy_event.tag: codex/hooks/eventorganiser_register_taxonomy_event.tag/index.md
+    - eventorganiser_register_taxonomy_event.venue: codex/hooks/eventorganiser_register_taxonomy_event.venue/index.md
+    - eventorganiser_remote_geocode: codex/hooks/eventorganiser_remote_geocode/index.md
+    - eventorganiser_restore_booking: codex/hooks/eventorganiser_restore_booking/index.md
+    - eventorganiser_restored_booking: codex/hooks/eventorganiser_restored_booking/index.md
+    - eventorganiser_save_event: codex/hooks/eventorganiser_save_event/index.md
+    - eventorganiser_save_venue: codex/hooks/eventorganiser_save_venue/index.md
+    - eventorganiser_stylesheet_handle_..handle.: codex/hooks/eventorganiser_stylesheet_handle_..handle./index.md
+    - eventorganiser_stylesheet_src: codex/hooks/eventorganiser_stylesheet_src/index.md
+    - eventorganiser_stylesheet_src_..handle.: codex/hooks/eventorganiser_stylesheet_src_..handle./index.md
+    - eventorganiser_template_stack: codex/hooks/eventorganiser_template_stack/index.md
+    - eventorganiser_ticket_options_after: codex/hooks/eventorganiser_ticket_options_after/index.md
+    - eventorganiser_timezone: codex/hooks/eventorganiser_timezone/index.md
+    - eventorganiser_transition_booking_status: codex/hooks/eventorganiser_transition_booking_status/index.md
+    - eventorganiser_trim_excerpt: codex/hooks/eventorganiser_trim_excerpt/index.md
+    - eventorganiser_update_event_ticket: codex/hooks/eventorganiser_update_event_ticket/index.md
+    - eventorganiser_updated_event: codex/hooks/eventorganiser_updated_event/index.md
+    - eventorganiser_venue_address_fields: codex/hooks/eventorganiser_venue_address_fields/index.md
+    - eventorganiser_venue_deleted: codex/hooks/eventorganiser_venue_deleted/index.md
+    - eventorganiser_venue_excerpt: codex/hooks/eventorganiser_venue_excerpt/index.md
+    - eventorganiser_venue_map_options: codex/hooks/eventorganiser_venue_map_options/index.md
+    - eventorganiser_venue_marker: codex/hooks/eventorganiser_venue_marker/index.md
+    - eventorganiser_venue_tooltip: codex/hooks/eventorganiser_venue_tooltip/index.md
+- Documentation:
+  - Overview: documentation/index.md
+  - Quick Start:
+    - Quick Start: documentation/quick-start/index.md
+    - Displaying a calendar: documentation/quick-start/displaying-a-calendar/index.md
+    - Displaying a list of events: documentation/quick-start/displaying-a-list-of-events/index.md
+    - Displaying a map of events: documentation/quick-start/displaying-a-map-of-events/index.md
+    - Displaying a map of venues: documentation/quick-start/displaying-a-map-of-venues/index.md
+    - Selling tickets to an event: documentation/quick-start/selling-tickets-to-an-event/index.md
+    - Adding a simple RSVP: documentation/quick-start/adding-a-simple-rsvp/index.md
+    - Customising the Booking Form: documentation/quick-start/customising-the-booking-for/index.md
+    - Importing an iCal feed from Google: documentation/quick-start/importing-an-ical-feed-from-google-2/index.md
+    - Subscribing to an iCal feed: documentation/quick-start/subscribing-to-an-ical-feed/index.md
+    - Custom markers for Google maps: documentation/quick-start/custom-markers-for-google-maps/index.md
+    - Changing Date & Time Format: documentation/quick-start/changing-date-time-format/index.md
+  - Shortcodes:
+    - Shortcodes: documentation/shortcodes/index.md
+    - Calendar: documentation/shortcodes/calendar/index.md
+    - Widget Calendar: documentation/shortcodes/widget-calendar/index.md
+    - Events List: documentation/shortcodes/events-list/index.md
+    - Events Map: documentation/shortcodes/events-map/index.md
+    - Venue Map: documentation/shortcodes/venue-map/index.md
+    - Posterboard: documentation/shortcodes/posterboard/index.md
+    - Subscribe Link: documentation/shortcodes/subscribe-link/index.md
+    - Booking Form: documentation/shortcodes/booking-form/index.md
+    - Event Search: documentation/shortcodes/event-search/index.md
+    - Events User Is Attending: documentation/shortcodes/events-user-is-attending/index.md
+    - Booking History: documentation/shortcodes/booking-history/index.md
+  - Widgets:
+    - Widgets: documentation/widgets/index.md
+    - Calendar: documentation/widgets/calendar/index.md
+    - Events List: documentation/widgets/events-list/index.md
+    - Agenda: documentation/widgets/agenda/index.md
+    - Categories: documentation/widgets/categories/index.md
+    - Venues: documentation/widgets/venues/index.md
+    - User Is Attending: documentation/widgets/user-is-attending/index.md
+  - Bookings:
+    - Bookings: documentation/bookings/index.md
+    - Selling Your First Ticket: documentation/bookings/selling-your-first-ticket/index.md
+    - Custom Booking Forms: documentation/bookings/custom-booking-forms/index.md
+    - Booking Form API: documentation/bookings/booking-form-api/index.md
+    - Booking Options: documentation/bookings/booking-options/index.md
+    - Gateways:
+      - Gateways: documentation/bookings/gateways/index.md
+      - PayPal: documentation/bookings/gateways/paypal/index.md
+      - Offline: documentation/bookings/gateways/offline/index.md
+      - Stripe: documentation/bookings/gateways/stripe/index.md
+      - Authorize.net: documentation/bookings/gateways/authorize-net/index.md
+      - PayPal Pro: documentation/bookings/gateways/paypal-pro/index.md
+    - Changing the “thank you” message: documentation/bookings/changing-the-thank-you-message/index.md
+    - Notification Emails: documentation/bookings/notification-emails/index.md
+    - Managing Your Bookings: documentation/bookings/managing-your-bookings/index.md
+    - Emailing Attendees: documentation/bookings/emailing-attendees/index.md
+    - Ticket Options: documentation/bookings/ticket-options/index.md
+    - Custom Email Templates: documentation/bookings/custom-email-templates/index.md
+    - Exporting Booking Data: documentation/bookings/exporting-booking-data/index.md
+  - Theme Integration:
+    - Theme Integration: documentation/theme-integration/index.md
+    - Overview: documentation/theme-integration/overview/index.md
+    - How Do I Customise The Templates?: documentation/theme-integration/how-do-i-customise-the-templates/index.md
+    - Turning Off Template Handling: documentation/theme-integration/turning-off-template-handling/index.md
+    - FAQ: documentation/theme-integration/faq/index.md
+  - Querying Events:
+    - Querying Events: documentation/querying-events/index.md
+    - Overview: documentation/querying-events/overview/index.md
+    - Date Formats: documentation/querying-events/date-formats/index.md
+    - Relative date formats: documentation/querying-events/relative-date-formats/index.md
+    - Querying Venues: documentation/querying-events/querying-venues/index.md
+    - Getting Events via Venue Queries: documentation/querying-events/getting-events-via-venue-queries/index.md
+    - Proximity Queries: documentation/querying-events/proximity-queries/index.md
+  - Event Submissions:
+    - Event Submissions: documentation/event-submissions/index.md
+    - Creating your submission form: documentation/event-submissions/creating-your-submission-form/index.md
+    - Form settings: documentation/event-submissions/form-settings/index.md
+    - Displaying your form: documentation/event-submissions/displaying-your-form/index.md
+    - FAQ: documentation/event-submissions/faq/index.md
+  - Importing events:
+    - Importing events: documentation/importing-events/index.md
+    - Importing events from an iCal feed: documentation/importing-events/importing-events-from-an-ical-feed/index.md
+  - i18n:
+    - i18n: documentation/i18n/index.md
+    - Locale codes: documentation/i18n/locale-codes/index.md
+extra_css:
+- stylesheets/extra.css
+markdown_extensions:
+- admonition
+- tables
+- toc:
+    permalink: true

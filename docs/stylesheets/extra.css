@@ -1,0 +1,60 @@
+.eo-chip {
+  display: inline-block;
+  vertical-align: middle;
+  margin-left: 0.45rem;
+  padding: 0.18rem 0.48rem;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: 0;
+}
+
+.eo-chip-pro {
+  color: #fff;
+  background: #b54728;
+}
+
+.eo-api-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  gap: 1.5rem;
+  align-items: start;
+  margin: 1rem 0;
+}
+
+.eo-api-grid-column {
+  min-width: 0;
+}
+
+.eo-api-grid-column h2 {
+  margin-top: 0;
+}
+
+.eo-api-grid-column ul {
+  padding-left: 1.25rem;
+}
+
+.eo-api-since {
+  display: inline-block;
+  margin: -0.25rem 0 1rem;
+  color: var(--md-default-fg-color--light);
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.eo-api-grid-column li {
+  margin: 0.25rem 0;
+  overflow-wrap: anywhere;
+}
+
+.md-typeset table th {
+  background: var(--md-default-fg-color--lightest);
+  font-weight: 700;
+}
+
+@media screen and (max-width: 44rem) {
+  .eo-api-grid {
+    grid-template-columns: 1fr;
+  }
+}

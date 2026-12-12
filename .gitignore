@@ -1,0 +1,7 @@
+.venv/
+site/
+__pycache__/
+*.pyc
+codex
+*.py
+README.md
