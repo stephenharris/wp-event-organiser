@@ -1,6 +1,5 @@
 # Event Organiser Pro v3
 
-# Event Organiser Pro v3
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

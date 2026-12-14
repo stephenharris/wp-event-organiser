@@ -1,6 +1,5 @@
 # Events current user is attending
 
-# Events current user is attending
 
 This shortcode displays the events that the logged-in user is attending. By default it displays only **future** events.
 

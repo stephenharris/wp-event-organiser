@@ -1,6 +1,5 @@
 # Creating Your Own Shortcodes
 
-# Creating Your Own Shortcodes
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

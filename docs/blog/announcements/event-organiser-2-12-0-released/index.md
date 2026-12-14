@@ -1,6 +1,5 @@
 # Event Organiser 2.12.0 released
 
-# Event Organiser 2.12.0 released
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

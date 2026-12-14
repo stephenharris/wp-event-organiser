@@ -1,6 +1,5 @@
 # Venue Thumbnails
 
-# Venue Thumbnails
 
 To display the venue thumbnail in your theme
 

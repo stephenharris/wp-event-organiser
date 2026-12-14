@@ -1,6 +1,5 @@
 # Event Organiser Pro Features
 
-# Event Organiser Pro Features
 
 This premium add-on to the hugely popular WordPress event management plug-in not only adds booking management to your website, but also a host of other features:
 

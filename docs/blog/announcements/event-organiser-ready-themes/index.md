@@ -1,6 +1,5 @@
 # Event Organiser Ready Themes
 
-# Event Organiser Ready Themes
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

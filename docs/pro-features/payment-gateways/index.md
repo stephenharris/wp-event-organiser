@@ -1,6 +1,5 @@
 # Payment Gateways
 
-# Payment Gateways
 
 
 

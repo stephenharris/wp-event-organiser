@@ -1,6 +1,5 @@
 # Adding alternative locations for templates
 
-# Adding alternative locations for templates
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

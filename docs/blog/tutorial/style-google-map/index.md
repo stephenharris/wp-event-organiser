@@ -1,6 +1,5 @@
 # Style your Google map
 
-# Style your Google map
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

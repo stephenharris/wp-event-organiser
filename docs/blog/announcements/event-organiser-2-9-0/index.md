@@ -1,6 +1,5 @@
 # Event Organiser 2.9.0
 
-# Event Organiser 2.9.0
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

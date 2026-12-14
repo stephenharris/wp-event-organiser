@@ -1,6 +1,5 @@
 # Event Organiser FES 1.3
 
-# Event Organiser FES 1.3
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

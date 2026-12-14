@@ -1,6 +1,5 @@
 # PayPal Security Update
 
-# PayPal Security Update
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

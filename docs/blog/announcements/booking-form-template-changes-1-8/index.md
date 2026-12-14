@@ -1,6 +1,5 @@
 # Booking form template changes in 1.8
 
-# Booking form template changes in 1.8
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

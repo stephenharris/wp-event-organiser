@@ -1,6 +1,5 @@
 # Using the Form API to add additional fields
 
-# Using the Form API to add additional fields
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

@@ -1,6 +1,5 @@
 # Restricting bookings by user role
 
-# Restricting bookings by user role
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

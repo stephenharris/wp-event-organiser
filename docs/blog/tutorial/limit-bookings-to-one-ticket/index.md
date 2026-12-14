@@ -1,6 +1,5 @@
 # Limit bookings to one ticket
 
-# Limit bookings to one ticket
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

@@ -1,6 +1,5 @@
 # Managing your bookings
 
-# Managing your bookings
 
 
 

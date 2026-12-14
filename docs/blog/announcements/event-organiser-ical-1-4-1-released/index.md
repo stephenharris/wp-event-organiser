@@ -1,6 +1,5 @@
 # Event Organiser iCal 1.4.1 Released
 
-# Event Organiser iCal 1.4.1 Released
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

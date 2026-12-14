@@ -1,6 +1,5 @@
 # Change Which Gateways Are Enabled For An Event
 
-# Change Which Gateways Are Enabled For An Event
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

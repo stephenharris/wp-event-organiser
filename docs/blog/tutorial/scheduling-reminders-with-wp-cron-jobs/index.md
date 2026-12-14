@@ -1,6 +1,5 @@
 # Scheduling Reminders with WP-Cron Jobs
 
-# Scheduling Reminders with WP-Cron Jobs
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

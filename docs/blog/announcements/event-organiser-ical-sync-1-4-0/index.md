@@ -1,6 +1,5 @@
 # Event Organiser iCal Sync 1.4.0
 
-# Event Organiser iCal Sync 1.4.0
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

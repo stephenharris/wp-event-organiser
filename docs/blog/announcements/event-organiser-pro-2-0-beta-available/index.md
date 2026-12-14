@@ -1,6 +1,5 @@
 # Event Organiser Pro 2.0-Beta available
 
-# Event Organiser Pro 2.0-Beta available
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

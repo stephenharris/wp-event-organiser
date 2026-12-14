@@ -1,6 +1,5 @@
 # Colour events according to venue
 
-# Colour events according to venue
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

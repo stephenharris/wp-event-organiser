@@ -1,6 +1,5 @@
 # How To Change The Return Url (PayPal)
 
-# How To Change The Return Url (PayPal)
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

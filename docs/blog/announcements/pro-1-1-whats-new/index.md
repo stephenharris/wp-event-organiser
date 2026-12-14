@@ -1,6 +1,5 @@
 # Pro 1.1 – What’s New
 
-# Pro 1.1 – What’s New
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

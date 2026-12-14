@@ -1,6 +1,5 @@
 # Pro 1.6 released
 
-# Pro 1.6 released
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

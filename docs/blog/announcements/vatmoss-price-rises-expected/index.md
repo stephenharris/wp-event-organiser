@@ -1,6 +1,5 @@
 # VATMOSS – Price rises expected
 
-# VATMOSS – Price rises expected
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

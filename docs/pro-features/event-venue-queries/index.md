@@ -1,6 +1,5 @@
 # Event-Venue Queries
 
-# Event-Venue Queries
 
 
 

@@ -1,6 +1,5 @@
 # Displaying different gateways for different events
 
-# Displaying different gateways for different events
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

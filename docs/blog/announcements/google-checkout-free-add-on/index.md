@@ -1,6 +1,5 @@
 # Google Checkout – Free Add-on
 
-# Google Checkout – Free Add-on
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

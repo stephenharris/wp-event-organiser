@@ -1,6 +1,5 @@
 # Creating your own events page
 
-# Creating your own events page
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

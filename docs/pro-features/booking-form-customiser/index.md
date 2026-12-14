@@ -1,6 +1,5 @@
 # Booking Form Customiser
 
-# Booking Form Customiser
 
 The booking form customiser allows you to easily tailor the booking form to suit your needs. Whether its requiring a meal choice, contact details or t-shirt size – Event Organiser gives you an array of field options to collect the information you need for your events.
 

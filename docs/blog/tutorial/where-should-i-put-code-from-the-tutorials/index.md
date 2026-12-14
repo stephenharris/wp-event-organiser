@@ -1,6 +1,5 @@
 # Where should I put code from the tutorials?
 
-# Where should I put code from the tutorials?
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

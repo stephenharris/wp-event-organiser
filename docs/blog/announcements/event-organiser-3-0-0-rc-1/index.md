@@ -1,6 +1,5 @@
 # Event Organiser 3.0.0 (release candidate)
 
-# Event Organiser 3.0.0 (release candidate)
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

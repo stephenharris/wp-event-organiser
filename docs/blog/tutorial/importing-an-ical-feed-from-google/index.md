@@ -1,6 +1,5 @@
 # Importing an ICAL feed from Google
 
-# Importing an ICAL feed from Google
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

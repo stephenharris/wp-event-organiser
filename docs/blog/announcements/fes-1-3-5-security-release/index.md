@@ -1,6 +1,5 @@
 # FES 1.3.5 Security Release
 
-# FES 1.3.5 Security Release
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

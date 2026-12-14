@@ -1,6 +1,5 @@
 # Venue Custom Fields
 
-# Venue Custom Fields
 
 Event Organiser Pro makes it incredibly easy to associate custom information and thumbnails to your venue. If you already familiar with WordPress’ ‘featured image’ and ‘custom fields’ functionality, then you’re set to go with venues to.
 

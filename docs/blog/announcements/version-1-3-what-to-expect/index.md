@@ -1,6 +1,5 @@
 # Version 1.3: What to expect
 
-# Version 1.3: What to expect
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
@@ -23,7 +22,7 @@ Think of this as the event list, in map form. For example you could display a ma
 
 (You could display a map of events at a given venue, but that would be… well, pointless). The tooltip for the displayed venues can be over-ridden by the shortcode `eventorganiser_event_map_tooltip`, but by default it displays a list of events occuring at that venue and matching specified query.
 
-][2](https://wp-event-organiser.com/wp-content/uploads/2013/07/event-map.png) Event map with tooltip. (Looks event better with [custom venue markers!](../custom-markers-for-google-maps/index.md))
+![Event map with tooltip](../../../assets/images/event-map.png) Event map with tooltip. (Looks even better with [custom venue markers!](../custom-markers-for-google-maps/index.md))
 
 You can find more [details on this shortcode on this page](https://wp-event-organiser.com/documentation/shortcodes/event-google-map/).
 

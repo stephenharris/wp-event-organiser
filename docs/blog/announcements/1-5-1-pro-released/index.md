@@ -1,6 +1,5 @@
 # 1.5.1 Pro Released
 
-# 1.5.1 Pro Released
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

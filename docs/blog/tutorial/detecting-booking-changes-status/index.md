@@ -1,6 +1,5 @@
 # Detecting when a booking changes status
 
-# Detecting when a booking changes status
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

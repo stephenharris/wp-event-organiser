@@ -1,6 +1,5 @@
 # Call for Beta Testers
 
-# Call for Beta Testers
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

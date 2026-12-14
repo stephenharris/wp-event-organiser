@@ -1,6 +1,5 @@
 # Event Organiser Pro 1.8.0
 
-# Event Organiser Pro 1.8.0
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

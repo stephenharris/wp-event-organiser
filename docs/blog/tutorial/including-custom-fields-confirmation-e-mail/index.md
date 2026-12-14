@@ -1,6 +1,5 @@
 # Including custom fields in confirmation e-mail
 
-# Including custom fields in confirmation e-mail
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

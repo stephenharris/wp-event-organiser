@@ -1,6 +1,5 @@
 # Style Your PayPal Payment Page
 
-# Style Your PayPal Payment Page
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

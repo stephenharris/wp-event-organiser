@@ -1,6 +1,5 @@
 # Version 1.4 (Pro): What to expect
 
-# Version 1.4 (Pro): What to expect
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

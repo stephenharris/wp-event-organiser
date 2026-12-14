@@ -1,6 +1,5 @@
 # Email the Venue when a Booking is Made
 
-# Email the Venue when a Booking is Made
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

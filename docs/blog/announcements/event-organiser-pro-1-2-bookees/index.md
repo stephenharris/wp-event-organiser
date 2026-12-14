@@ -1,6 +1,5 @@
 # Event Organiser Pro 1.2: Bookees
 
-# Event Organiser Pro 1.2: Bookees
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

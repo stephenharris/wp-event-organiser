@@ -1,6 +1,5 @@
 # PayPal and auto-confirmation
 
-# PayPal and auto-confirmation
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

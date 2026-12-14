@@ -1,6 +1,5 @@
 # Using event colours in your theme
 
-# Using event colours in your theme
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

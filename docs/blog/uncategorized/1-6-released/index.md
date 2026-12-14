@@ -1,6 +1,5 @@
 # 1.6 Released
 
-# 1.6 Released
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

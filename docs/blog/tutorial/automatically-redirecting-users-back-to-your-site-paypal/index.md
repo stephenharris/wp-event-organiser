@@ -1,6 +1,5 @@
 # Automatically Redirecting Users Back To Your Site (PayPal)
 
-# Automatically Redirecting Users Back To Your Site (PayPal)
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

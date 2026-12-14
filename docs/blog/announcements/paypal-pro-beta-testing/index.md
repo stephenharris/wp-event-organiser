@@ -1,6 +1,5 @@
 # PayPal Pro: Beta Testing
 
-# PayPal Pro: Beta Testing
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

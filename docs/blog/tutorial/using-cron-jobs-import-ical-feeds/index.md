@@ -1,6 +1,5 @@
 # Using cron jobs to import your iCal feeds
 
-# Using cron jobs to import your iCal feeds
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

@@ -1,6 +1,5 @@
 # Venue Markers: Custom Markers for Google Maps
 
-# Venue Markers: Custom Markers for Google Maps
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

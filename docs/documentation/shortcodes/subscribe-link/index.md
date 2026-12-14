@@ -43,7 +43,7 @@ Add a ‘subscribe to events’ button: the following adds a (Google) subscripti
 Add a Google subscription link with a Google calendar image
 
 ```
-[eo_subscribe title="Subscribe with Google" type="google"] <img src="//www.google.com/calendar/images/ext/gc_button1.gif" alt="0" border="0"> [/eo_subscribe]
+[eo_subscribe title="Subscribe with Google" type="google"] [/eo_subscribe]
 ```
 
 Add a ‘subscribe to events’ button using webcal for the venue “my-venue”:

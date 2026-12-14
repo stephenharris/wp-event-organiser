@@ -1,6 +1,5 @@
 # Event Organiser & WordPress 4.4
 
-# Event Organiser & WordPress 4.4
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

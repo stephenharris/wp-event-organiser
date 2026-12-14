@@ -1,6 +1,5 @@
 # 5 Extensions: Happy New Year from Event Organiser
 
-# 5 Extensions: Happy New Year from Event Organiser
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

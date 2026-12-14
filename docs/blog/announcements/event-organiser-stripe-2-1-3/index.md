@@ -1,6 +1,5 @@
 # Event Organiser Stripe 2.1.3
 
-# Event Organiser Stripe 2.1.3
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

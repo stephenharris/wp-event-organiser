@@ -1,6 +1,5 @@
 # FAQ
 
-# FAQ
 
 - [General](index.md)
 - [Troubleshooting](index.md)

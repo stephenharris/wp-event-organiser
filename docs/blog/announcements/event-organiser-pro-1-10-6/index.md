@@ -1,6 +1,5 @@
 # Event Organiser Pro 1.10.6
 
-# Event Organiser Pro 1.10.6
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

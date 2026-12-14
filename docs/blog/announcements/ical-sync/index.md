@@ -1,6 +1,5 @@
 # ICAL Sync – automatically import event feeds
 
-# ICAL Sync – automatically import event feeds
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

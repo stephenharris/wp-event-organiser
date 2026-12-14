@@ -1,6 +1,5 @@
 # Event Organiser 3.0.0: what’s changing
 
-# Event Organiser 3.0.0: what’s changing
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

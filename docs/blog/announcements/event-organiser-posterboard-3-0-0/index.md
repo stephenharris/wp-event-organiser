@@ -1,6 +1,5 @@
 # Event Organiser Posterboard 3.0.0
 
-# Event Organiser Posterboard 3.0.0
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

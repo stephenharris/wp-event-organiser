@@ -1,6 +1,5 @@
 # Adding your own payment gateway
 
-# Adding your own payment gateway
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

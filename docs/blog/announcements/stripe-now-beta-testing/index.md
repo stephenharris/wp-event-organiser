@@ -1,6 +1,5 @@
 # Stripe: Now Beta Testing
 
-# Stripe: Now Beta Testing
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

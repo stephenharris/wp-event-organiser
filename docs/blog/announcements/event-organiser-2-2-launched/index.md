@@ -1,6 +1,5 @@
 # Event Organiser 2.2 Launched
 
-# Event Organiser 2.2 Launched
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

@@ -1,6 +1,5 @@
 # Hook Documentation
 
-# Hook Documentation
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

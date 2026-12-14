@@ -1,6 +1,5 @@
 # Affiliates Scheme Launched
 
-# Affiliates Scheme Launched
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

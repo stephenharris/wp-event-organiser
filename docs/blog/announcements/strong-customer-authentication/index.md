@@ -1,6 +1,5 @@
 # Strong Customer Authentication
 
-# Strong Customer Authentication
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

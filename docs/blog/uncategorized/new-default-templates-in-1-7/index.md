@@ -1,6 +1,5 @@
 # New Default Templates In 1.7
 
-# New Default Templates In 1.7
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

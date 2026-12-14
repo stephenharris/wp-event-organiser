@@ -1,6 +1,5 @@
 # Stripe 2.0 & iCal 2.0 Updates
 
-# Stripe 2.0 & iCal 2.0 Updates
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

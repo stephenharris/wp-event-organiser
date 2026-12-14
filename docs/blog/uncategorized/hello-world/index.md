@@ -1,6 +1,5 @@
 # Hello world!
 
-# Hello world!
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

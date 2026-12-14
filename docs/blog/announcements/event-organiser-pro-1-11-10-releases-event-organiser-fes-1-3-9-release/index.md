@@ -1,6 +1,5 @@
 # Event Organiser Pro 1.11.10 releases & Event Organiser FES 1.3.9 release
 
-# Event Organiser Pro 1.11.10 releases & Event Organiser FES 1.3.9 release
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

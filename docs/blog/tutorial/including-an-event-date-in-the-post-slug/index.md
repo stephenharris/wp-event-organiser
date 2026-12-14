@@ -1,6 +1,5 @@
 # Including an event date in the post slug
 
-# Including an event date in the post slug
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

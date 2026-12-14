@@ -1,6 +1,5 @@
 # Google Maps now requires an API key
 
-# Google Maps now requires an API key
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

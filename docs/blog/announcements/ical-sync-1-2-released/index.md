@@ -1,6 +1,5 @@
 # iCal Sync 1.2 Released
 
-# iCal Sync 1.2 Released
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

@@ -1,6 +1,5 @@
 # 1.7 Ready For Beta Testers & Translators!
 
-# 1.7 Ready For Beta Testers & Translators!
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

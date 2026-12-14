@@ -1,6 +1,5 @@
 # Front-end Event Submissions
 
-# Front-end Event Submissions
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

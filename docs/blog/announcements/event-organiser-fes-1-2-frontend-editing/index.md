@@ -1,6 +1,5 @@
 # Event Organiser FES 1.2: Frontend Editing
 
-# Event Organiser FES 1.2: Frontend Editing
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

@@ -1,6 +1,5 @@
 # View & Edit a Booking
 
-# View & Edit a Booking
 
 
 
@@ -26,7 +25,7 @@ This page lists
 
 The side bar includes information about the bookee as well as the status of the booking.
 
-][3](https://wp-event-organiser.com/wp-content/uploads/2013/02/single-booking.png) Booking admin page
+![Booking admin page](../../assets/images/single-booking.png) Booking admin page
 
 ### Deleting a ticket from a booking
 

@@ -1,6 +1,5 @@
 # Changing the venue map icon
 
-# Changing the venue map icon
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

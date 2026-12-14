@@ -1,6 +1,5 @@
 # Discount Codes 1.2
 
-# Discount Codes 1.2
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

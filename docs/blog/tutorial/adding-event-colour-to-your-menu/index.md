@@ -1,6 +1,5 @@
 # Adding event colour to your menu
 
-# Adding event colour to your menu
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

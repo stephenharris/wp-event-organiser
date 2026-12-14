@@ -1,6 +1,5 @@
 # Custom Times for Occurrences
 
-# Custom Times for Occurrences
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

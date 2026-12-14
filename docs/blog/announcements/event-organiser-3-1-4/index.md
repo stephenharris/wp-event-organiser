@@ -1,6 +1,5 @@
 # Event Organiser 3.1.4
 
-# Event Organiser 3.1.4
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

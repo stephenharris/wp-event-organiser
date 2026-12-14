@@ -1,6 +1,5 @@
 # Hello Tutorials!
 
-# Hello Tutorials!
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 

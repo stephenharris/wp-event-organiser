@@ -1,6 +1,5 @@
 # Sending an email after an offline booking
 
-# Sending an email after an offline booking
 
 By
 [Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
