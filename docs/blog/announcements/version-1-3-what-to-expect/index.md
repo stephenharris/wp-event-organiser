@@ -34,7 +34,7 @@ Managing your bookings now become *a lot* easier with the search bar at the top 
 
 Its a ‘clever’ search in that: – By default it searches for bookings by bookee log-in or name – If the search term contains an ‘@’, it instead searches for bookings by bookee email – If you start the search term with a ‘#’ it searches for matching booking reference numbers.
 
-][5](https://wp-event-organiser.com/wp-content/uploads/2013/07/search-bookings.png) You can now search bookings by ID, bookee name or log-on, or bookee email
+![Search bookings](../../../assets/images/search-bookings.png) You can now search bookings by ID, bookee name or log-on, or bookee email
 
 ---
 
