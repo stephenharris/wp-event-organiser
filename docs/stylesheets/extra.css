@@ -15,6 +15,81 @@
   background: #b54728;
 }
 
+.eo-home-intro {
+  max-width: 58rem;
+  margin: 1rem auto 2.5rem;
+  text-align: center;
+  font-size: 1.25rem;
+  line-height: 1.5;
+}
+
+.eo-home-intro p {
+  margin: 1.25rem 0;
+}
+
+.eo-home-intro strong,
+.eo-home-intro a {
+  color: var(--md-primary-fg-color);
+}
+
+.eo-home-feature {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: 2.5rem;
+  margin: 2.5rem 0;
+}
+
+.eo-home-feature--reverse .eo-home-image {
+  order: -1;
+}
+
+.eo-home-text h2 {
+  margin-top: 0;
+  text-align: left;
+}
+
+.eo-home-image {
+  min-width: 0;
+  text-align: center;
+}
+
+.eo-home-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0 auto;
+}
+
+.eo-home-full {
+  margin: 2.5rem 0;
+  text-align: center;
+}
+
+.eo-home-full h2 {
+  margin-bottom: 0.75rem;
+}
+
+.eo-home-full p {
+  max-width: 58rem;
+  margin: 0 auto;
+}
+
+@media screen and (max-width: 44rem) {
+  .eo-home-feature {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .eo-home-feature--reverse .eo-home-image {
+    order: 0;
+  }
+
+  .eo-home-text h2 {
+    text-align: center;
+  }
+}
+
 .eo-api-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
