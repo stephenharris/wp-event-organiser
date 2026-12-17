@@ -12,11 +12,6 @@ tags:
 # Detecting when a booking changes status
 
 
-By
-[Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
-on
-April 9, 2014
-
 You may wish to detect when a booking’s status changes, so that you can perform some action (for instance, e-mail the bookee that their booking has been cancelled).
 
 To detect when a booking changes status you can whose one of three hooks:

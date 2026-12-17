@@ -10,11 +10,6 @@ tags:
 # PayPal Security Update
 
 
-By
-[Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
-on
-April 1, 2016
-
 In April 2015 the PCI Security Standards Council [issued guidance](https://www.pcisecuritystandards.org/documents/Migrating_from_SSL_Early_TLS_Information_Supplement_v1.pdf) that SSL and early versions of TLS could no longer be considered secure. It set a deadline of June 30th 2016 for payment vendors to only allow connections over a TLS1.2 secured channels. As part of this, PayPal (and other payment vendors) have begun the process of updating the security requirements of their APIs.
 
 In short, this means your server needs to be updated (if it hasn’t already) to be support these more secure channels.

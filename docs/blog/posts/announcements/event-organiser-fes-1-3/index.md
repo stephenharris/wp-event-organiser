@@ -8,11 +8,6 @@ categories:
 # Event Organiser FES 1.3
 
 
-By
-[Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
-on
-December 3, 2015
-
 ## Templates
 
 All form elements now have corresponding templates (though some, such as the input and number fields, share the same template). This templates live in `event-organiser-fes/templates/elements/` and include template parts for form labels, descriptions and error message. You can over-ride a template by copying it the root of your theme.

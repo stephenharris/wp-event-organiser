@@ -8,11 +8,6 @@ categories:
 # 5 Extensions: Happy New Year from Event Organiser
 
 
-By
-[Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
-on
-January 7, 2014
-
 The new year is starting out busy with no less than 5 extensions being released:
 
 ---

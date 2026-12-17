@@ -8,11 +8,6 @@ categories:
 # Event Organiser 2.2 Launched
 
 
-By
-[Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
-on
-July 23, 2013
-
 Event Organiser 2.2 went live today on the [repository](http://wordpress.org/plugins/event-organiser/). Here’s a short summary of what you can expect:
 
 ## Additional Options For Subscribe to Events Shortcode

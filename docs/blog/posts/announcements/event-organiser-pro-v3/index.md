@@ -13,11 +13,6 @@ tags:
 # Event Organiser Pro v3
 
 
-By
-[Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
-on
-August 27, 2019
-
 If you wish to get hold of a beta copy of Event Organiser Pro 3, please [get in touch here](https://wp-event-organiser.com/contact/).
 
 ## Breaking changes

@@ -12,11 +12,6 @@ tags:
 # Google Checkout – Free Add-on
 
 
-By
-[Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
-on
-April 19, 2013
-
 Event Organiser Pro launched last week, and with it the ability to sell tickets via PayPal, or offline. Today, with [this free add-on](http://wordpress.org/extend/plugins/event-organiser-google-checkout/), you can sell tickets via Google checkout.
 
 ### That’s not all…

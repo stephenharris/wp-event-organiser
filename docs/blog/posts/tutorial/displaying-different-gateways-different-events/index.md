@@ -11,11 +11,6 @@ tags:
 # Displaying different gateways for different events
 
 
-By
-[Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
-on
-December 21, 2013
-
 The 1.5 update added the filter `eventorganiser_booking_form_gateways`, this allows you to filter the gateways that appear on the booking form (and also to do so by event).
 
 Lets suppose you have multiple events and want to accept offline payments on some, and PayPal on others. You can do that from 1.5 with a bit of code.

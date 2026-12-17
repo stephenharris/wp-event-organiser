@@ -11,11 +11,6 @@ tags:
 # Event Organiser Stripe 2.1.2
 
 
-By
-[Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
-on
-May 18, 2016
-
 This is a minor bugfix update which addresses the following:
 
 - Adds support for translations

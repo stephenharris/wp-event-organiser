@@ -8,11 +8,6 @@ categories:
 # Event Organiser & WordPress 4.4
 
 
-By
-[Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
-on
-December 9, 2015
-
 ---
 
 **Update (9th December):**

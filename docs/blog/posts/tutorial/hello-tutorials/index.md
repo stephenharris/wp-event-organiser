@@ -8,11 +8,6 @@ categories:
 # Hello Tutorials!
 
 
-By
-[Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
-on
-March 15, 2013
-
 I’ve opened up a new section on this site: **tutorials**.
 
 These tutorials will be both user and developer focussed, and designed to help you get the most out of Event Organiser. The vast majority of these tutorials will only be available to those who have purchased the [premium add-on](../../../../pro-features/index.md) – but I shall be making some tutorials available to everyone.

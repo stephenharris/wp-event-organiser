@@ -8,11 +8,6 @@ categories:
 # Event Organiser Pro 1.8.0
 
 
-By
-[Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
-on
-August 8, 2014
-
 1.8.0 was released today. There are lot of bug fixes and minor improvements, but predominantly there has been a major change in the booking form (described). This is effectively “part 2” of a two-part -major revamp of booking form handling which start in 1.7.0.
 
 A full list of changes can be found in the change log.

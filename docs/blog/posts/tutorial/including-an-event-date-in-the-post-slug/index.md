@@ -8,11 +8,6 @@ categories:
 # Including an event date in the post slug
 
 
-By
-[Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
-on
-March 15, 2013
-
 While events can have multiple dates, there is only *one* page for an event – and so an event date included in the url might not make much sense. But if you have a collection of events with the same name, or you only have single events: an url of the form `events/event/my-event-2013-03-13` provides an unambiguous way to point to your event.
 
 The following code hooks onto when an event is saved, it then uses the event title and the *schedule start* (for single events this just the date, for recurring events this is the first start date), to generate a unique slug (hopefully the title and date will make it unique enough!).

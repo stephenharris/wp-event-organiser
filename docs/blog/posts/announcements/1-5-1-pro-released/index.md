@@ -8,11 +8,6 @@ categories:
 # 1.5.1 Pro Released
 
 
-By
-[Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
-on
-January 7, 2014
-
 This release just contains the following bug-fixes:
 
 - Fixed bug with (only) free bookings (see https://wp-event-organiser.com/forums/topic/error-some-fields-are-not-valid/).

@@ -10,11 +10,6 @@ tags:
 # Including custom fields in confirmation e-mail
 
 
-By
-[Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
-on
-July 1, 2014
-
 **29th April 2016 Update:** This post has been updated to reflect changes in the API introduced in 1.11.0
 
 Event Organiser Pro allows you to add additional fields to your booking form. You can use this to collect additional information about the bookee.

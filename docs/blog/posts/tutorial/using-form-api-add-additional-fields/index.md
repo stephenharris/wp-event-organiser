@@ -8,11 +8,6 @@ categories:
 # Using the Form API to add additional fields
 
 
-By
-[Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
-on
-October 28, 2014
-
 This tutorial has been updated after Pro v1.10.0 release to account for improvements to the booking form API.
 
 It some cases it might not be desirable or convenient to add fields via the form customiser. This may be because you as the developer do no want the actual end user to be able to edit or remove a particular field. Or you may want the field to have a known ID (which you set) rather than a numeric one allocated to it by the plug-in.

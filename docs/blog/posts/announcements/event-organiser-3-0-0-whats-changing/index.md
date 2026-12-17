@@ -8,11 +8,6 @@ categories:
 # Event Organiser 3.0.0: what’s changing
 
 
-By
-[Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
-on
-January 20, 2016
-
 Event Organiser 3.0.0 changes the way the plug-in looks and, to a lesser degree, behaves on the front-end of your site, replaces some legacy API and increases the minimum WordPress version required.
 
 While these changes are intended to be improvements to the plug-in, and most can be easily reversed, because they may impact the front-end of your site we are jumping from the **2.\*.\*** branch to the **3.\*.\*** branch.

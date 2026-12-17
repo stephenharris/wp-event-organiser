@@ -12,11 +12,6 @@ tags:
 # Automatically Redirecting Users Back To Your Site (PayPal)
 
 
-By
-[Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
-on
-June 1, 2013
-
 By default auto-return is disabled in your PayPal account: when a user completes their purchase they remain on the PayPal site, and presented with a link back to your bookings page (which will display a thank you notice) – but they are not automatically redirected.
 
 Event if users do no return to your site, the payment will still have been processed, and their booking status updated accordingly.

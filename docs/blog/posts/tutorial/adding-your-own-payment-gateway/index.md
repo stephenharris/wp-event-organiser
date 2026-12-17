@@ -10,11 +10,6 @@ tags:
 # Adding your own payment gateway
 
 
-By
-[Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
-on
-April 22, 2013
-
 Last week I released [a Google checkout add-on](http://wordpress.org/extend/plugins/event-organiser-google-checkout/) for Event Organiser Pro. I hope to see many more payment gateways available – and I hope that you will be a part of that!
 
 With that in mind I wanted to take you through how any gateway can be added to Event Organiser in the form of a two-part tutorial. If you’re wondering where code in this tutorial should go, [see this post](../where-should-i-put-code-from-the-tutorials/index.md). The example used throughout this two-parter is the Google checkout add-on, and you can see the [code in its entirety here](https://github.com/stephenharris/event-organiser-google-checkout).

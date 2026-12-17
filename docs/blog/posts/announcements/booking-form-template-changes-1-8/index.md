@@ -8,11 +8,6 @@ categories:
 # Booking form template changes in 1.8
 
 
-By
-[Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
-on
-May 12, 2014
-
 At the time of writing, Event Organiser 1.7.0 is in beta.
 
 In 1.8 the booking form template is changing.

@@ -8,11 +8,6 @@ categories:
 # Call for Beta Testers
 
 
-By
-[Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
-on
-March 21, 2013
-
 Event Organiser Pro is *so close* to being launched – but it needs a little help to get it there. I’m after some beta testers who are willing to put the premium add-on through its paces. As a beta tester I’d like you to
 
 - Extensively test the plug-in

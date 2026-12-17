@@ -10,11 +10,6 @@ tags:
 # 1.7 Ready For Beta Testers & Translators!
 
 
-By
-[Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
-on
-January 18, 2013
-
 First of all thank you to all who have contributed to 1.7 – particularly those who have contributed code (it is very much appreciated!). I’m currently working on a way of giving such people more credit than just a mention in the change log.
 
 But no less important are beta testers and translators :). I’m hoping to build on the very successful release of 1.6 by ensuring that 1.7 is in great shape – but to do that, I need your help to weed out any bugs. So I’d like to encourage you to download the [dev-1.7 branch](https://github.com/stephenharris/Event-Organiser/tree/dev-1.7), give it a spin and report back with your findings (feel free to [open issues on Github](https://github.com/stephenharris/Event-Organiser/issues?milestone=&page=1&state=open)) or use the forums.

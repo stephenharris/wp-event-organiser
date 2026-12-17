@@ -12,11 +12,6 @@ tags:
 # Change Which Gateways Are Enabled For An Event
 
 
-By
-[Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
-on
-June 5, 2013
-
 Gateway settings (merchant account details etc) must be the same across all events – but it is possible to restrict which gateways appear on which events – for instance to allow PayPal purchases only on some events
 
 To do this we use the `eventorganiser_enabled_gateways` hook, which filters the enabled gateways.

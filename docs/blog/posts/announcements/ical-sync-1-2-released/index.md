@@ -13,11 +13,6 @@ tags:
 # iCal Sync 1.2 Released
 
 
-By
-[Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
-on
-November 9, 2013
-
 Fresh of the back of [Event Organiser 2.4](../2-4-released/index.md) and the improvements added into the iCal parser, this update of iCal Sync not only takes advantage of the added support, but also now provides much better feedback on feed errors or warnings.
 
 ### Improved Timezone Recognition

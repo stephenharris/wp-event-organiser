@@ -8,11 +8,6 @@ categories:
 # Event Organiser 2.6
 
 
-By
-[Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
-on
-December 5, 2013
-
 Event Organiser 2.6 has just been released and it’s WordPress 3.8 ready…
 
 Event Organiser admin calendar in WordPress 3.8

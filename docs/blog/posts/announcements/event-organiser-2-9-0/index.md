@@ -8,11 +8,6 @@ categories:
 # Event Organiser 2.9.0
 
 
-By
-[Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
-on
-September 16, 2014
-
 2.9.0 was released on the 16th September 2014 and brought some long-asked-for features, as well as a lot of tidying up and fixing of iCal feed generation & parsing, and as always additional unit tests to help keep development stable as we go ahead.
 
 ### Latitude/Longtitude editing

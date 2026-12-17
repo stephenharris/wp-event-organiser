@@ -8,11 +8,6 @@ categories:
 # Colour events according to venue
 
 
-By
-[Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
-on
-March 19, 2013
-
 By default events are coloured according to their category, however with a just a bit of code you can easily change this behaviour (you can even do this in just the core plug-in installed – but it requires a bit more work!).
 
 As always the following code should (ideally) live in a site utility plug-in, or – less ideally – in your child theme’s `functions.php`.

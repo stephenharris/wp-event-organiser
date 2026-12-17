@@ -13,11 +13,6 @@ tags:
 # Strong Customer Authentication
 
 
-By
-[Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
-on
-July 26, 2019
-
 ## What is Strong Customer Authentication
 
 Strong Customer Authentication is a new European regulation coming into effect on **September 14 2019**, which will require that customers authentication themselves for many online payments. This will be done by asking the customer two of the following:

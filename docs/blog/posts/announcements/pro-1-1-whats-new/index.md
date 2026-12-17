@@ -14,11 +14,6 @@ tags:
 # Pro 1.1 – What’s New
 
 
-By
-[Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
-on
-May 15, 2013
-
 1.1 is about be released this week so I’d share with you some of the updates that shall be included:
 
 # What’s in 1.1

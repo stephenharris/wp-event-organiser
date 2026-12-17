@@ -8,11 +8,6 @@ categories:
 # Event Organiser Pro 1.10.0-beta-2
 
 
-By
-[Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
-on
-March 20, 2015
-
 Event Organiser Pro 1.10.0 has finally reached public beta. This update has long been tested in-house and running live on a number of sites as part of a closed beta. Subject to further tests, this release
 
 **If you’re an existing customer and you wish to try out this version early, [please get in touch](https://wp-event-organiser.com/contact) to request 1.10.0-beta**

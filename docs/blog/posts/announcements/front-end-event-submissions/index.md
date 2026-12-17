@@ -8,11 +8,6 @@ categories:
 # Front-end Event Submissions
 
 
-By
-[Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
-on
-July 2, 2014
-
 The ability to allow users to submit events from the front-end of the website (and published, after moderation by an admin) as been a much requested feature.
 
 And now, with **Event Organiser Front-end Submissions** (or *FES* for short) you can do just that.

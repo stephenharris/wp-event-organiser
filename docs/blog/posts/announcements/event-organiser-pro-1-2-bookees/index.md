@@ -8,11 +8,6 @@ categories:
 # Event Organiser Pro 1.2: Bookees
 
 
-By
-[Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
-on
-June 15, 2013
-
 A bit later than expected, but 1.2 is ready for release. This update is mainly focussing on the bookee infrastructure, but there’s few other bits added in too.
 
 ### Bookee shortcodes

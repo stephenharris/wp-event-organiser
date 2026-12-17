@@ -8,11 +8,6 @@ categories:
 # Event Organiser & WordPress 4.2
 
 
-By
-[Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
-on
-February 21, 2015
-
 ## Some background
 
 WordPress is undergoing a steady change of its underlying database schema as part of its roadmap to [taxonomy meta and post relationships](https://make.wordpress.org/core/2013/07/28/potential-roadmap-for-taxonomy-meta-and-post-relationships/). This was announced in 2013, and since then ground has been made in that direction. WordPress 4.2 will be another step along that roadmap.

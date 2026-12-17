@@ -8,11 +8,6 @@ categories:
 # Where should I put code from the tutorials?
 
 
-By
-[Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
-on
-April 16, 2013
-
 In this tutorial I discuss the whys and hows of creating a *site utility plug-in*.
 
 To put this in bit of context:

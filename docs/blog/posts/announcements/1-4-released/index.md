@@ -11,11 +11,6 @@ tags:
 # 1.4 Released
 
 
-By
-[Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
-on
-September 28, 2013
-
 First of all a **big thank you** to all those who took 1.4 for an early spin and tested out the beta-versions. After some thorough testing I’m confident 1.4 is the best and most stable release to date.
 
 A summary of the features added can be [found here](../version-1-4-what-to-expect/index.md), but they include the much requested ‘*Simple Booking Mode*‘ (for when you just want users to RSVP), as well as booking form templates to give you complete flexibility when required. If you have any questions on this, please use the [General Questions](https://wp-event-organiser.com/forums/forum/general-question/) forum and I’ll either answer you there, or make a tutorial out of it.

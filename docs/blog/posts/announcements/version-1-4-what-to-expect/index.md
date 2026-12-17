@@ -8,11 +8,6 @@ categories:
 # Version 1.4 (Pro): What to expect
 
 
-By
-[Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
-on
-August 31, 2013
-
 1. [Booking Form Settings Tab](index.md)
 2. [Simple Booking Mode](index.md)
 3. [Booking Form Functions and Shortcodes](index.md)

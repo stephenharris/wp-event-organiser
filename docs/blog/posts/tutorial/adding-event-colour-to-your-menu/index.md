@@ -15,11 +15,6 @@ tags:
 # Adding event colour to your menu
 
 
-By
-[Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
-on
-May 23, 2013
-
 In [my last post](../using-event-colours-in-your-theme/index.md) I showed you how to dynamically print CSS to enable you to target parts of your site and colour them according to event category. In this post I’ll be showing an explicit example of how to use that to colour your menu items.
 
 If you need to get a colour corresponding to an event (rather than from the category directly), then you can use `eo_get_event_color()`. [See the docs](https://wp-event-organiser.com/documentation/function/eo_get_event_color/).

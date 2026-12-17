@@ -8,11 +8,6 @@ categories:
 # iCal Sync 1.1 released
 
 
-By
-[Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
-on
-October 17, 2013
-
 An update for the [iCal sync](https://wp-event-organiser.com/extensions/event-organiser-ical-sync/) extension was released earlier today.
 
 The update adds a couple of much-requested features:

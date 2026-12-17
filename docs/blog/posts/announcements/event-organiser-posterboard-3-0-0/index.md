@@ -8,11 +8,6 @@ categories:
 # Event Organiser Posterboard 3.0.0
 
 
-By
-[Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
-on
-September 9, 2016
-
 Event Organiser Posterboard 3.0.0 was released today. This a major release, which includes breaking changes (changes which alter the default behaviour of the plug-in).
 
 In most cases no action is required unless you wish to restore the default behaviour.

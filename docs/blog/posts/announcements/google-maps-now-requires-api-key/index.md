@@ -10,11 +10,6 @@ tags:
 # Google Maps now requires an API key
 
 
-By
-[Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
-on
-July 8, 2016
-
 Google Maps unfortunately now requires an API key in order for your site to use maps.
 
 This requirement applies to sites using maps **from the 22nd June**. Sites which had already used Google maps before then should find that the maps still function without a key. Details of that arrangement and the requirement to register an API key can be found here: http://googlegeodevelopers.blogspot.co.uk/2016/06/building-for-scale-updates-to-google.html.

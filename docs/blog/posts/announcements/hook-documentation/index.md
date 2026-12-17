@@ -11,11 +11,6 @@ tags:
 # Hook Documentation
 
 
-By
-[Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
-on
-January 18, 2014
-
 The Event Organiser [codex](http://codex.wp-event-organiser.com) now has a dedicated [*hook reference*](http://codex.wp-event-organiser.com/hook-index.html) section. This details the actions and filters used in Event Organiser, along with their location, arguments and examples of their use. Currently there are 52 hooks documented with more being added, including from Pro and other extensions.
 
 The hook reference builds upon the substantial **function reference** which details the various APIs which are available to developers wishing to extend or modify Event Organiser. It’s hoped that with the addition of the hook reference, the codex can become an indispensable resource for developers.

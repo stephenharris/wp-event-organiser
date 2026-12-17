@@ -11,11 +11,6 @@ tags:
 # Event Organiser 2.12.0 released
 
 
-By
-[Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
-on
-February 21, 2015
-
 **Event Organiser 2.12.0** was released today. It includes a number of bug fixes, including pre-emptive changes to [ensure WordPress 4.2 compatibility](../event-organiser-wordpress-4-2/index.md).
 
 ## WordPress 4.2 compatibility

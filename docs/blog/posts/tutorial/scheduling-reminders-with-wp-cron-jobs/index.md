@@ -10,11 +10,6 @@ tags:
 # Scheduling Reminders with WP-Cron Jobs
 
 
-By
-[Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
-on
-May 13, 2013
-
 [John asked](https://wp-event-organiser.com/forums/topic/pre-sales-question-reminder-emails/)
 
 > I’m building a website that requires people who’ve booked for an event to be sent an email 24 hours before the event, and then a different email 24 hours after the event. Is this possible in the Pro version?

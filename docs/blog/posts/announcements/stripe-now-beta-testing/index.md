@@ -8,11 +8,6 @@ categories:
 # Stripe: Now Beta Testing
 
 
-By
-[Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
-on
-October 18, 2013
-
 I’m pleased to announce that the Stripe payment gateway extension is now available for beta-testing. The extension allows you to accept credit card payments for bookings on your site. Unfortunately Stripe is (currently) only available in the following countries:
 
 - United States

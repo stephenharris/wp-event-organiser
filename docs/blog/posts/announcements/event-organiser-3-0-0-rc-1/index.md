@@ -8,11 +8,6 @@ categories:
 # Event Organiser 3.0.0 (release candidate)
 
 
-By
-[Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
-on
-January 20, 2016
-
 Event Organiser 3.0.0 is due to be released in January 2016, and is the biggest update to date.
 
 While there are some fairly obscure breaking changes, mostly the API changes are backwards compatible. There is, however, a major revamp of the calendar shortcode – and in particular its appearance – as well as some minor tweaks to the default templates.

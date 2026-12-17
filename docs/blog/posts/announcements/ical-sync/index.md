@@ -8,11 +8,6 @@ categories:
 # ICAL Sync – automatically import event feeds
 
 
-By
-[Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
-on
-July 12, 2013
-
 I’m excited to announce that a new add-on for Event Organiser: *ICAL Sync* is nearly finished and will soon be available. Before then however, it needs to be beta-tested. So if you’re interested, read on!
 
 ### What does it do?

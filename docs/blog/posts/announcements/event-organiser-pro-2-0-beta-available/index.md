@@ -11,11 +11,6 @@ tags:
 # Event Organiser Pro 2.0-Beta available
 
 
-By
-[Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
-on
-July 19, 2018
-
 Event Organiser Pro 2.0 is the first major update since its initial release. A lot of the changes are under the hood, but there are a number of key features that have been requested that are included in this release, and these are listed below.
 
 Pro 2.0 has been tested internally, and by a select few customers on their live sites for the last few months, but it is now open to all customers prior to its deployment. Therefore if you wish to get hold of 2.0 now please use the form at the bottom of this page.

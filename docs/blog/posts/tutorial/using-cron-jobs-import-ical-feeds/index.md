@@ -8,11 +8,6 @@ categories:
 # Using cron jobs to import your iCal feeds
 
 
-By
-[Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
-on
-January 14, 2016
-
 [Event Organiser Sync](https://wp-event-organiser.com/extensions/event-organiser-ical-sync/) lets you pull in events from any number of feeds, and to specify the frequency with which this is done. It relies on “WP Cron” to do this and requires no server configuration.
 
 **WP Cron** is a form of pseudo-cron that WordPress uses (e.g. to publish scheduled posts). It allows you to *approximately* schedule jobs. The available frequencies are quite limited, but you can [register more schedules](http://codex.wordpress.org/Plugin_API/Filter_Reference/cron_schedules). However, it is not particular accurate.

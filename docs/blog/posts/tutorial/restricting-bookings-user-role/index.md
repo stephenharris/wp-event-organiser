@@ -11,11 +11,6 @@ tags:
 # Restricting bookings by user role
 
 
-By
-[Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
-on
-August 18, 2014
-
 This tutorial is very similar to this tutorial on [limiting bookings to one ticket](../limit-bookings-to-one-ticket/index.md).
 
 At the time of writing, the above article uses an outdated, but still available API. That tutorial shall shortly be updated to reflect this. This tutorial uses the current API.

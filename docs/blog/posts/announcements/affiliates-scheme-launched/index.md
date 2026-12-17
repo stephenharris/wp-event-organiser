@@ -10,11 +10,6 @@ tags:
 # Affiliates Scheme Launched
 
 
-By
-[Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
-on
-July 17, 2013
-
 I’m pleased to announce that the affiliate program for Event Organiser has just been launched.
 
 We consider Event Organiser to be the best event management plug-in for WordPress, and we want to reward those who not only agree, but who agree enough to tell others. Referrals which result in a successful sale earn you **25%** of the checkout total – so you could easily be receiving **£30 per sale**.

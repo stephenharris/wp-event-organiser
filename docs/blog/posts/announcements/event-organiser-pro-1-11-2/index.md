@@ -8,11 +8,6 @@ categories:
 # Event Organiser Pro 1.11.2
 
 
-By
-[Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
-on
-November 3, 2015
-
 Event Organiser Pro **1.11.2** is a minor bugfix release to address a few issues that have come to light:
 
 - Event search shortcode now uses the registered labels for taxonomies rather than hardcoding the labels (This means if you’re using changing the labels of the event category, venue or tag taxonomies, these are reflected in the event search shortcode).

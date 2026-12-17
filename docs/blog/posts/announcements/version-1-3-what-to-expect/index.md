@@ -8,11 +8,6 @@ categories:
 # Version 1.3: What to expect
 
 
-By
-[Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
-on
-July 25, 2013
-
 Event Organiser Pro 1.3 is due to be released later today so I thought I’d give you a summary of all the enhancements made and features added.
 
 ---

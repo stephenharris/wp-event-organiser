@@ -8,11 +8,6 @@ categories:
 # Event Organiser Pro 1.10.0
 
 
-By
-[Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
-on
-May 3, 2015
-
 This much awaited update introduces a number of significant improvements.
 
 ## Booking form templates now over-ridable by themes

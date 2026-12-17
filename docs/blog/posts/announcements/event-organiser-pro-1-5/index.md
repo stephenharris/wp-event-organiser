@@ -10,11 +10,6 @@ tags:
 # Event Organiser Pro 1.5
 
 
-By
-[Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
-on
-December 6, 2013
-
 Just in time for WordPress 3.8, I’m pleased to announce Event Organiser Pro 1.5. This update brings a lot of the features that have been requested by you. Most of these changes are ‘out of sight’ (unless required), and so Event Organiser retains it’s simple to use user-interface.
 
 Here’s a brief summary of what you can expect:

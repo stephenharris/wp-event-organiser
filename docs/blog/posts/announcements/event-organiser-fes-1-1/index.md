@@ -8,11 +8,6 @@ categories:
 # Event Organiser FES 1.1
 
 
-By
-[Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
-on
-September 10, 2014
-
 Event Organiser FES 1.1 was released today, which is fully compatible with WordPress 4.0 (it fixes some deprecation notices you may have seen if in debug mode).
 
 Additionally it adds two major features:

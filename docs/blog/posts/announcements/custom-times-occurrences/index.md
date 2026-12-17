@@ -8,11 +8,6 @@ categories:
 # Custom Times for Occurrences
 
 
-By
-[Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
-on
-March 5, 2015
-
 An often requested feature is to have a recurring event whose occurrences may happen at different times. Currently you can define an initial event and can repeat that across days, weeks, months or years according to fairly complex rules. However, each occurrence is at the **same time of day**.
 
 Event Organiser **2.12.0** changes that – but it has been introduced as “beta feature”. This means to enable it (for the time being), you have to add

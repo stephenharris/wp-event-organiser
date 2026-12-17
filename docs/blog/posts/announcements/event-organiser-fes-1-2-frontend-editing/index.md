@@ -11,11 +11,6 @@ tags:
 # Event Organiser FES 1.2: Frontend Editing
 
 
-By
-[Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
-on
-June 19, 2015
-
 Event Organiser FES 1.2.0 has now been released. This release fixes a few minor bugs, but is largely focussed on one new feature: front-end editing (of submitted events).
 
 Firstly, this is **not enabled by default**, and there is no UI option for it (at present). Instead, to enable this feature add:

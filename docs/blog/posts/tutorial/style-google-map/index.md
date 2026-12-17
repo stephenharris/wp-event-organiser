@@ -11,11 +11,6 @@ tags:
 # Style your Google map
 
 
-By
-[Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
-on
-January 3, 2015
-
 Event Organiser 2.10.0 was released a couple of weeks ago, and I wanted to cover a very simple change included in that update but gives you much greater control over how Event Organiser’s (Google) maps appear on your site. That is support for [Google map styles](https://developers.google.com/maps/documentation/javascript/styling).
 
 ## Google Maps Styles property

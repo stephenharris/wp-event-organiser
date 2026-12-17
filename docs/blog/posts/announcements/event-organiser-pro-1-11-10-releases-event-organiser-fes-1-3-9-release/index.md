@@ -11,11 +11,6 @@ tags:
 # Event Organiser Pro 1.11.10 releases & Event Organiser FES 1.3.9 release
 
 
-By
-[Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
-on
-April 27, 2017
-
 There have been recent bug-fix releases for Pro and FES extensions. Both of these fixes an issue with the **select**, **radio** and **checkbox** fields in the booking / event submission forms.
 
 Specifically users can modify the HTML of those fields in the browser to submit whatever value they like. While there is **no security implications** for the plug-in in themselves it’s important to be aware that this means you cannot trust the user supplied option to be one of the values you have listed.

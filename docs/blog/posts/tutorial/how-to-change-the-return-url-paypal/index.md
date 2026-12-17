@@ -12,11 +12,6 @@ tags:
 # How To Change The Return Url (PayPal)
 
 
-By
-[Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
-on
-June 3, 2013
-
 As mentioned in [this article on enabling auto-redirect](../automatically-redirecting-users-back-to-your-site-paypal/index.md), setting the return url [in PayPal accounts] will not affect the url they are redirected too as the plug-in specifies the return url when it sends the user to the gateway.
 
 By default users are returned to the booking page with a thank you noticed displayed at the top. To change the page to which they’re returned you can use the `eventorganiser_pre_gateway_checkout_paypal` hook. This filter, filters the cart array, before it is used to generate the url to which the bookee is sent to complete payment.

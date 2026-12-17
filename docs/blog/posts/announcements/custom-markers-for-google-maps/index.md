@@ -8,11 +8,6 @@ categories:
 # Venue Markers: Custom Markers for Google Maps
 
 
-By
-[Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
-on
-July 23, 2013
-
 Just the other week, I announced that [Event Organiser iCal sync](../ical-sync/index.md) was ready for beta-testing. Now I’m pleased to say that the next add-on, Event Organiser Venue Markers, is ready for beta testing. And these two are just the start of a range of add-ons which will seek to address more advanced or involved requirements.
 
 This add-on allows you to use custom markers for your site’s Google maps.

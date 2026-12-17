@@ -11,11 +11,6 @@ tags:
 # Event Organiser Pro 1.10.6
 
 
-By
-[Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
-on
-August 13, 2015
-
 This a minor patch release which addresses the following:
 
 - An incompatibility with the soon to be released WordPress 4.3

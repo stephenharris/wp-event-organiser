@@ -10,11 +10,6 @@ tags:
 # Adding alternative locations for templates
 
 
-By
-[Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
-on
-May 8, 2013
-
 By default WordPress ‘scans’ your (parent & child) theme files looking for template files. Then when it’s displaying content to the end user, it chooses the most appropriate template file (via its [template hierarchy](http://codex.wordpress.org/Template_Hierarchy)), with child templates taking precedence over parent templates.
 
 Event Organiser adds in another layer. If the content is relating to events (events page, single event page, venue page, event category page etc), and an *event* template **has not** been selected, then the plug-in selects the appropriate default template from its templates directory. To use your own templates, then, you simply need to add your own event templates to your parent/child theme. [See this page for details](https://wp-event-organiser.com/documentation/editing-the-templates/).

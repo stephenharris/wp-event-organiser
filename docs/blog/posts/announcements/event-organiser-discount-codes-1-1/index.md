@@ -12,11 +12,6 @@ tags:
 # Event Organiser Discount Codes 1.1
 
 
-By
-[Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
-on
-February 15, 2014
-
 The [discount codes extension](https://wp-event-organiser.com/extensions/event-organiser-discount-codes/) for Event Organiser was released earlier today. This is a fairly minor update which fixes a minor JavaScript bug and adds four filters (2 client site, 2 server side):
 
 - `eventorganiser.is_discount_valid` – filters whether a discount is valid, client side

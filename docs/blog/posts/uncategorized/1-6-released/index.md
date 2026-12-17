@@ -8,11 +8,6 @@ categories:
 # 1.6 Released
 
 
-By
-[Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
-on
-December 13, 2012
-
 This morning 1.6 went live! Thanks to all those who contributed.
 
 In particular I’d like to thank Pascal Zerr who extended the fullcalendar shortcode so that it accept further attributes. And also to kuemerle (for venue map improvements) and Csaba Erdei (for beta testing and localisation improvements). It’s great to have people helping out!

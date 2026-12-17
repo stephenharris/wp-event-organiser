@@ -8,11 +8,6 @@ categories:
 # Event Organiser iCal Sync 1.4.0
 
 
-By
-[Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
-on
-July 9, 2014
-
 Event Organiser iCal Sync 1.4.0 has just been released. This update is focussed on **developers**, and end-users won’t notice any changes (beyond a few UI bug fixes).
 
 As mentioned this update is focussed on developers. The aim of this update was to allow developers to more easily manipulate or build off of iCal sync. If the added features don’t make much sense, then it’s probable you don’t really need them.

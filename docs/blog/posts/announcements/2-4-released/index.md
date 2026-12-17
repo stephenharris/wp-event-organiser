@@ -8,11 +8,6 @@ categories:
 # 2.4 Released
 
 
-By
-[Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
-on
-October 30, 2013
-
 I’m pleased to announce Event Organiser 2.4 has been released. He’s a round-up of what you can expect:
 
 ## Improved iCal Parser

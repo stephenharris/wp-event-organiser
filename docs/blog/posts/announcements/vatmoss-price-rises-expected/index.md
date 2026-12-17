@@ -8,11 +8,6 @@ categories:
 # VATMOSS – Price rises expected
 
 
-By
-[Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
-on
-November 27, 2014
-
 You are probably aware of the recent [VAT changes](https://www.gov.uk/government/publications/vat-supplying-digital-services-and-the-vat-mini-one-stop-shop/vat-supplying-digital-services-and-the-vat-mini-one-stop-shop) on sales of digital goods, due to take effect on the 1st January 2015. It is with great regret that in light of these changes, EU customers will effectively be subject to a price increase as of January 2015.
 
 ## What are the new EU VAT changes?

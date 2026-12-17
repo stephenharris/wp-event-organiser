@@ -8,11 +8,6 @@ categories:
 # Event Organiser Pro 1.11.0 RC1
 
 
-By
-[Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
-on
-September 5, 2015
-
 1.11.0 RC1 is now available upon request, with the intention of releasing 1.11.0 in the coming weeks. This release has been longer in the making than originally anticipated, but they are a lot of big improvements.
 
 **Please note that the minimum requirement for Pro has been raised from Event Organiser 2.0.0 to Event Organiser 2.1.0**

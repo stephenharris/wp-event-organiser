@@ -8,11 +8,6 @@ categories:
 # Event Organiser Pro 1.7.2
 
 
-By
-[Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
-on
-June 5, 2014
-
 1.7.2 has just been released. This is a fairly minor bug-fix update that addresses a few issues.
 
 - **Uses HTTP\_X\_HTTP\_METHOD\_OVERRIDE instead of PUT/DELETE requests –**  

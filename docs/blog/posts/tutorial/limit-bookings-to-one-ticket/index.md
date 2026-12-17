@@ -12,11 +12,6 @@ tags:
 # Limit bookings to one ticket
 
 
-By
-[Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
-on
-July 10, 2013
-
 In some situations you’ll only want to limit bookings to one ticket and/or prevent bookees from making additional bookings for events for which they have already placed bookings for. In this article I’ll walk you through how you can achieve that.
 
 First let’s look at the function we’ll be making use of: `eo_user_has_bookings()`. You can see its [codex page here](http://codex.wp-event-organiser.com/function-eo_user_has_bookings.html). This function takes up to 4 arguments

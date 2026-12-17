@@ -11,11 +11,6 @@ tags:
 # PayPal Pro: Beta Testing
 
 
-By
-[Stephen Harris](https://wp-event-organiser.com/blog/author/stephenharris/ "Stephen Harris") 
-on
-May 27, 2014
-
 If you have a payment gateway that you want to see supported by Event Organiser, you can request it with **[this form](../../../../pro-features/payment-gateways/index.md)**.
 
 Out of the box, Event Organiser supports PayPal and ‘offline’ as means of selling tickets. There is also the [stripe extension](https://wp-event-organiser.com/extensions/event-organiser-stripe-gateway/), for accepting credit card payments on your site (without sending them to PayPal). And now, finally, there is an extension for PayPal Pro.
