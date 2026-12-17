@@ -4,6 +4,7 @@ site_url: https://wp-event-organiser.github.io/
 repo_url: https://github.com/wp-event-organiser/wp-event-organiser
 theme:
   name: material
+  custom_dir: overrides
   features:
   - navigation.instant
   - navigation.tabs

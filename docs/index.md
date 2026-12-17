@@ -1,3 +1,9 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
 <div class="eo-home-intro">
 
 <p>Event Organiser offers the most <strong>comprehensive</strong>, and yet <strong>easy to use</strong>, event and calendar plug-in for WordPress.</p>

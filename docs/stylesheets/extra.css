@@ -1,3 +1,8 @@
+.md-content {
+  max-width: 58rem;
+  margin: 0 auto;
+}
+
 .eo-chip {
   display: inline-block;
   vertical-align: middle;
