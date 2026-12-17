@@ -1,14 +1,8 @@
 # FAQ
 
-
-- [General](index.md)
-- [Troubleshooting](index.md)
-- [Pre-sales](index.md)
-- [Post-sales](index.md)
-
 ## General
 
-[### How do I customise the appearance of events?](index.md)
+### How do I customise the appearance of events?
 
 A brief summary is give below, more details can be found on the [theme integration documentation](../documentation/theme-integration/index.md)
 
@@ -52,17 +46,17 @@ All other events pages have their own template which fits into the WordPress tem
 | `taxonomy-event-category.php` | The template for displaying listings of events in a particular category |
 | `taxonomy-event-tag.php` | The template for displaying listings of events with a particular category |
 
-[### What shortcodes are available?](index.md)
+### What shortcodes are available?
 
 There are a number of shortcodes available – both in the free version and some extensions (like Pro and Front-end submissions). Documentation on the shortcodes [can be found here](../documentation/shortcodes/index.md).
 
-[### What widgets are available?](index.md)
+### What widgets are available?
 
 There are a number of widgets available – both in the free version and some extensions (like Pro). Documentation on the widgets [can be found here](../documentation/widgets/index.md).
 
 ## Troubleshooting
 
-[### I get a “Fatal error: Allowed memory size of X bytes exhausted” error](index.md)
+### I get a “Fatal error: Allowed memory size of X bytes exhausted” error
 
 The error message indicates that the server has exhausted all the memory allocated to it.
 
@@ -98,7 +92,7 @@ However, even if that does resolve the issue you may still like to try to identi
 
 Event Organiser and all its extensions are built to be as efficient as is possible, and are tested on development sites alongside approximately 100 plugins, so while a memory leak is very unlikely to be the cause, please contact support if you think you’ve found a bug.
 
-[### I cannot navigate between months on the widget calendar](index.md)
+### I cannot navigate between months on the widget calendar
 
 If clicking on the ‘next’ month causes the page to reload – the javascript has not been loaded. This is usually because the theme does not call [`wp_footer`](http://codex.wordpress.org/Function_Reference/wp_footer) in the footer.
 
@@ -120,7 +114,7 @@ Notice the `%1$s` and `%2$s` in the `before_widget` argument. These allow the wi
 
 If you are still unable to determine the cause of the problem, or how to fix, please use the plug-in forums with a link to your site and I’ll take a look.
 
-[### The full calendar doesn’t display any events](index.md)
+### The full calendar doesn’t display any events
 
 The calendar should display all published events.
 
@@ -131,84 +125,18 @@ If you find the *calendar doesn’t appear* this is usually caused by the theme 
 
 If the calendar *does* appear, but gets stuck loading, the cause is usually the AJAX response. If your site is in ‘debug’ mode – this can be due to error messages from other plug-ins being printed. You can view the AJAX response in your browsers console (E.g. Firefox’s firebug or Chrome’s dev tools). If you are still unable to determine the cause of the problem, or how to fix, please use the plug-in forums with a link to your site.
 
-[### What do I do if the event pages don’t look right?](index.md)
+### What do I do if the event pages don’t look right?
 
 Unfortunately its impossible for the default templates to work with *every* theme. Occasionally, they simply don’t work well with a given theme – the content might fill the width of the page, the sidebar might seem displaced or sometimes the event content might not appear “right”. The solution is to edit the default templates to fit in with your theme (you can use your theme’s own templates as a guideline). [You can find more information here](https://wp-event-organiser.com/documentation/editing-the-templates/)
 
 ## Pre-sales
 
-[### Can I try before I buy?](index.md)
+### Can I purchase extensions?
 
-We cannot offer products on a “trial” basis, however you can [try Event Organiser Pro for free here](https://wp-event-organiser.com/try-it/). We hope to extend this to other products shortly.
-
-You are encouraged to try Event Organiser before purchasing any extensions, and if you are unsure whether a particular extension is right for you, please don’t hesitate to use the [pre-sales forums](https://wp-event-organiser.com/forums/forum/pre-sales-questions/).
-
-[### What do I get with my license?](index.md)
-
-Your license grants you access to all of our support resources, user and developer tutorials and updates for one calendar year from your purchase date. You’ll also receive priority support, depending on your purchase (Personal, Business or Developer license).
-
-The Business license comes bundled with some of the extensions, and the Developer license comes with them all. You can view all of Event Organiser’s extensions [here](https://wp-event-organiser.com/extensions)
-
-[### How long does my license key last?](index.md)
-
-Your license key shall last one year from the date of purchase. You can, if you wish, renew your license key (at a 50% discount) during the 2 months immediately before your key expires.
-
-To renew your license key simply log-in to [your account](https://wp-event-organiser.com/my-account) and view your purchase history. Purchases eligible for renewal shall have a “Renew” link next to them.
-
-The plug-in shall continue to function after the key expires. See [What happens when my license key expires?](http://localhost/wp-event-organiser/faq/)
-
-[### What happens when my license key expires?](index.md)
-
-While the plug-in shall continue to function as before, you shall no longer be eligible for support or updates. If you wish to continue receiving support and updates, you shall need to renew your license key (which can be done during the two months immediately before the date your key expires). Currently renewals are offered at a 50% discount. See [How long does my license key last?](http://localhost/wp-event-organiser/faq/)
-
-[### Do you offer refunds?](index.md)
-
-Under the EU Consumer Rights Directive you have the right to a full refund without giving any reason until
-
-- 14 days after purchase,
-- or you download the item
-
-whichever is sooner (see the [terms & conditions](https://wp-event-organiser.com/terms-conditions/)).
-
-After that point, since we are offering non-tangible digital goods, a refund shall generally only be considered if there is a bug with the purchased item which cannot be addressed in a reasonable period of time. Because of the variable nature it may be necessary that you co-operate with us to determine the nature of the bug.
-
-While we are not liable for problems which arise from bugs in third-party plug-ins or themes, we shall, as time allows, provide assistance in resolving such problems
-
-You are strongly encouraged to download and try Event Organiser before purchasing any items. If you are not sure if the plug-in is right for you – you can [try Pro for free](https://wp-event-organiser.com/try-it/) or ask on the [forums](https://wp-event-organiser.com/forums/forum/pre-sales-questions-pro/).
-
-Further details can be found in the [terms & conditions](https://wp-event-organiser.com/terms-conditions/).
-
-[### What are the minimum requirements of the extensions?](index.md)
-
-Unless otherwise stated on the extension’s page, the minimum requirement for Event Organiser and any extension is
-
-- WordPress 3.3 or greater
-- Event Organiser 2.1 or greater
-- PHP version 5.2.4 or greater
-- MySQL version 5.0 or greater
-
-[### How many sites does a multsite network count as?](index.md)
-
-One. A [multisite](http://codex.wordpress.org/Create_A_Network) is one installation of WordPress with multiple “network sites” running off it. Technically, this means that each network site is running off the same codebase of WordPress, Event Organiser and any extensions you’ve purchased. For this reason the entire network counts as one site.
-
-When entering your license key on a multisite network you do so via the network settings (not the settings page for each network site). The key is then good for the entire network.
-
-This means you can use Personal, Business or Developer license keys on a network site.
+As of **January 1st 2026** I am no longer selling extensions. Some extensions may be made freely available in the near future. Please see [this post](blog/announcements/event-organiser-extensions-end-sales-support-update/) for more details.
 
 ## Post-sales
 
-[### Why is my license key is invalid?](index.md)
+### Why is my license key is invalid?
 
-If your key appears invalid you can find out why by hovering over the help icon (“?”) that appears next to where you enter your license key. This shall offer a reason for why the license key is invalid. Reasons include (but not limited to ):
-
-- The site limit has been reached
-- The key has expired
-- The key not provided / license could no be found (this usually means it has been entered in correctly)
-
-If you think that the key has been incorrectly labelled as invalid, please [get in touch](https://wp-event-organiser.com/contact) (providing your license key). This can happen, for example, if your site moves to a new hosting providing or your host changes your site’s server.
-
-[### I can’t update my purchase, what should I do?](index.md)
-
-Typically this should only occur if the license key is invalid (See “Why is my license key is invalid??”). You can purchase a new license or, if you believe your license key should still be valid, please use [this contact form](https://wp-event-organiser.com/contact) referencing your key.
-
-If we are experiencing any technical difficulties, these will be announced on our twitter feed [@eventorgwp](http://@eventorgwp).
+As of **December 17th 2026**, license keys are no longer being validated. Plug-ins will continue to function as normal. Updates and support are not currently  available, but may be made freely available in the near future. 
