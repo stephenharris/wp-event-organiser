@@ -31,4 +31,4 @@ function myprefix_set_offline_booking_message(){
 add_filter( 'eventorganiser_pro_get_option_booking_complete_message_offline', 'myprefix_set_offline_booking_message' );
 ```
 
-The above code-snippet should ideally live in a dedicated plug-in (See [this post](../../../blog/tutorial/where-should-i-put-code-from-the-tutorials/index.md) for an explanation why), but will also work in your theme’s `functions.php`.
+The above code-snippet should ideally live in a dedicated plug-in (See [this post](../../../blog/posts/tutorial/where-should-i-put-code-from-the-tutorials/index.md) for an explanation why), but will also work in your theme’s `functions.php`.

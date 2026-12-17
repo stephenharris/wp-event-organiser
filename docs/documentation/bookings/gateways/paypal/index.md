@@ -31,7 +31,7 @@ PayPal has an option that allows customers to check out without creating an acco
 
 ## Debugging PayPal Instant Payment Notifications (IPN)
 
-PayPal are [updating their live services](https://www.paypal-knowledge.com/infocenter/index?page=content&widgetview=true&id=FAQ1916&viewlocale=en_US) on ~~June 17, 2016~~ June 30, 2017 to improve security (Their sandbox service has already been updated). **What you should do:** Ensure your server supports HTTPS connections through CURL/fsockopen using TLS 1.2 or newer certificates. If you need help doing this please [read this post](../../../../blog/announcements/paypal-security-update/index.md).
+PayPal are [updating their live services](https://www.paypal-knowledge.com/infocenter/index?page=content&widgetview=true&id=FAQ1916&viewlocale=en_US) on ~~June 17, 2016~~ June 30, 2017 to improve security (Their sandbox service has already been updated). **What you should do:** Ensure your server supports HTTPS connections through CURL/fsockopen using TLS 1.2 or newer certificates. If you need help doing this please [read this post](../../../../blog/posts/announcements/paypal-security-update/index.md).
 
 After a booking has been paid for PayPal sends your site an IPN to confirm this. You can check the IPN history page for more information on IPN deliverability here: <https://www.paypal.com/us/cgi-bin/webscr?cmd=_display-ipns-history>
 
@@ -47,7 +47,7 @@ When Event Organiser receives an IPN it validates and verifies it with PayPal be
 
 **2. Do you get the message “There’s a problem with the merchant’s PayPal account”** This occurs if the PayPal e-mail you provided does not match a PayPal account. Please check the e-mail provided.
 
-**3. Can your site communicate securely with PayPal?** To check this please follow the advice on [this post](../../../../blog/announcements/paypal-security-update/index.md).
+**3. Can your site communicate securely with PayPal?** To check this please follow the advice on [this post](../../../../blog/posts/announcements/paypal-security-update/index.md).
 
 **4. Are you using any plugins to block incoming traffic, e.g. a ‘coming soon plugin’** This plug-in may be preventing PayPal’s IPN from reaching the Event Organiser.
 

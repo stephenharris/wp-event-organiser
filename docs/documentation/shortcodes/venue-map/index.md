@@ -6,7 +6,7 @@ To displays a Google map of a venues:
 [eo_venue_map venue="my-venue-slug"]
 ```
 
-An example of a venue map with tooltip (and custom icon via [custom venue markers](../../../blog/announcements/custom-markers-for-google-maps/index.md))
+An example of a venue map with tooltip (and custom icon via [custom venue markers](../../../blog/posts/announcements/custom-markers-for-google-maps/index.md))
 
 ## Attributes
 

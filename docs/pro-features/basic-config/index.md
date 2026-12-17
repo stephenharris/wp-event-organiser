@@ -34,7 +34,7 @@ This includes
 
 1. *Live switch* – You can switch this gateway between ‘Live’, ‘Sandbox’ or ‘Disabled’. When ‘Sandbox’ is selected, and sandbox PayPal account is entered below you can test your event’s bookings without making an actual transaction.
 2. *PayPal Email* – The e-mail associated to your PayPal account (or sandbox account, when testing in ‘Sandbox mode’ above.
-3. *PayPal page style* – PayPal allows you to customise the appearance of the booking payment page. [Find out more here](../../blog/tutorial/style-your-paypal-payment-page/index.md).
+3. *PayPal page style* – PayPal allows you to customise the appearance of the booking payment page. [Find out more here](../../blog/posts/tutorial/style-your-paypal-payment-page/index.md).
 4. *PayPal local Site* – Select which one of the PayPal localised sites you wish to use as part of the booking payment.
 
 ## Offline payment

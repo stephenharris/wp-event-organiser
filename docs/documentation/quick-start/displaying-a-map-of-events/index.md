@@ -6,7 +6,7 @@ An events map displays events on a Google map – and allows you to restrict whi
 
 It is very similar to the [venue map](../../shortcodes/venue-map/index.md), the chief difference is how the venues shown are determined: the venue map displays a map of either the venue of the current event, specified venues or all venues. The events map, however, shows a Google map of events which match the specified query.
 
-Event map with tooltip. (Looks event better with [custom venue markers!](../../../blog/announcements/custom-markers-for-google-maps/index.md))
+Event map with tooltip. (Looks event better with [custom venue markers!](../../../blog/posts/announcements/custom-markers-for-google-maps/index.md))
 
 ### How to display an events map
 

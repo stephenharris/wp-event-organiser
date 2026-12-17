@@ -5,7 +5,7 @@ Event Organiser Pro makes it incredibly easy to associate custom information and
 
 ### Venue Meta
 
-Venue custom fields (or venue meta) allows you to store arbitrary extra information associated with a venue. It could be contact phone number, the names of staff at the venue, opening times or even the colour of the venue, if say, you wanted to [colour your event calendar according to venue](../../blog/tutorial/colour-events-according-to-venue/index.md) rather than category.
+Venue custom fields (or venue meta) allows you to store arbitrary extra information associated with a venue. It could be contact phone number, the names of staff at the venue, opening times or even the colour of the venue, if say, you wanted to [colour your event calendar according to venue](../../blog/posts/tutorial/colour-events-according-to-venue/index.md) rather than category.
 
 Data is stored in key/value pairs – with a key, for example, being ‘opening\_time’ and the value, ‘9am-5pm’. Each key can have more than one corresponding value. So a key might be ‘staff’ and it may have the values ‘Fred’, ‘Wilma’, ‘Barney’ and ‘Betty’.
 

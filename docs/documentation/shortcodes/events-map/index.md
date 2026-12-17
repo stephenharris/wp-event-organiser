@@ -10,7 +10,7 @@ You can think of this as the [event list shortcode](../events-list/index.md), bu
 
 Please note that the events map does not currently support the **no\_events** attribute
 
-Event map with tooltip. (Looks event better with [custom venue markers!](../../../blog/announcements/custom-markers-for-google-maps/index.md))
+Event map with tooltip. (Looks event better with [custom venue markers!](../../../blog/posts/announcements/custom-markers-for-google-maps/index.md))
 
 ### Examples
 

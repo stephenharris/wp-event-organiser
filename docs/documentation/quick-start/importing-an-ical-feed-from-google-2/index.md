@@ -2,7 +2,7 @@
 
 Event Organiser allows you to import any iCal (`.ics`) feeds into your WordPress website very easily. Optionally you can also import any categories or venues present in the feed[1](index.md). In this article I show you how you can import an iCal feed from Google calendar.
 
-If we want your website to subscribe to a feed(s) and automatically import their events, then check out our  **[iCal Sync addon](../../../blog/announcements/ical-sync/index.md)**. This post deals with **one-off manual** iCal imports from Google calendar.
+If we want your website to subscribe to a feed(s) and automatically import their events, then check out our  **[iCal Sync addon](../../../blog/posts/announcements/ical-sync/index.md)**. This post deals with **one-off manual** iCal imports from Google calendar.
 
 ### Step 1: Get the iCal feed address
 
