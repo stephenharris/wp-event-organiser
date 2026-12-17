@@ -13,8 +13,9 @@ theme:
   - search.highlight
   palette:
   - scheme: default
-    primary: blue grey
+    primary: black
     accent: red
+  logo: assets/images/logo-white.png
 plugins:
 - search
 - blog:
