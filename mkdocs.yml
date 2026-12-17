@@ -1,7 +1,6 @@
 site_name: Event Organiser
 site_description: Documentation, guides, FAQ, and product information for Event Organiser.
 site_url: https://wp-event-organiser.github.io/
-repo_url: https://github.com/wp-event-organiser/wp-event-organiser
 theme:
   name: material
   custom_dir: overrides
@@ -17,6 +16,7 @@ theme:
     primary: blue grey
     accent: red
 plugins:
+- search
 - blog:
     blog_dir: blog
     post_url_format: "{categories}/{slug}"
